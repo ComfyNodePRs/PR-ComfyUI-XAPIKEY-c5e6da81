@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T15:25:21Z",
+  "synced_at": "2026-12-12T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -398,24 +398,24 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 724,
+    "total_skus": 726,
     "categories": {
-      "other": 314,
-      "gmail_hotmail": 106,
+      "other": 317,
+      "gmail_hotmail": 104,
       "tiktok": 47,
-      "chatgpt_openai": 35,
+      "chatgpt_openai": 38,
       "social": 21,
-      "vpn": 20,
+      "vpn": 19,
       "eleven_suno": 16,
-      "adobe": 14,
-      "ai_video_image": 14,
-      "capcut": 13,
-      "office_cloud": 11,
+      "ai_video_image": 15,
+      "capcut": 14,
+      "adobe": 13,
+      "office_cloud": 12,
       "telegram": 11,
       "zoom": 11,
       "minimax": 10,
-      "veo_gemini": 10,
       "streaming": 9,
+      "veo_gemini": 8,
       "kling": 6,
       "learning": 6,
       "netflix": 6,
@@ -429,7 +429,6 @@
       "higgsfield": 3,
       "vieon": 3,
       "meitu": 2,
-      "figma": 1,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
@@ -458,13 +457,13 @@
         "in_stock": true
       },
       {
-        "id": "36faa4ead926b7a3",
-        "name": "HEYGEN CREATOR 600 CREDITS 1 THÁNG BẢO HÀNH 3DAYS",
-        "description": "Login trực tiếp",
+        "id": "036acd4a84ddd7b6",
+        "name": "Heygen PRO 1.000 Credit 30 Ngày (Bảo hành 24H)",
+        "description": "Heygen Pro\n🔥 1000 credit\n📦 Trôi date\n🛡 Bảo hành: 24H\n📦 Tài khoản cấp sẵn",
         "category": "ai_video_image",
         "category_name": "🖼 AI Ảnh / Video",
-        "price_vnd": 16.384615,
-        "price_credit": 16.384615,
+        "price_vnd": 24.769231,
+        "price_credit": 24.769231,
         "in_stock": true
       },
       {
@@ -488,13 +487,13 @@
         "in_stock": true
       },
       {
-        "id": "0d88180ada4bb3de",
-        "name": "ChatGPT Pro 100$ - 1 tháng Bảo hành 3 ngày",
-        "description": "-ChatGPT Pro 100$,tài khoản trả phí chính hãng,không phải [paid-offer],siêu bền.\n-Định dạng: Mail | Pass | 2Fa\n-Hạn gói: 1 tháng\n-Bảo hành: 3 ngày (KBH khách hàng sử dụng vi phạm chính sách của GPT).\n-Tài khoản đã được check kĩ trước khi bán.\n-Khách hàng nhận tài khoản tự bảo quản.\n-Tài khoản không có sẵn,sau khi thanh toán liên hệ admin để nhận.",
+        "id": "0d16f63cabd32576",
+        "name": "⚡Slot Chatgpt Business Gia Hạn Được 1 tháng Bảo hành Full",
+        "description": "🔥⚠ QUY ĐỊNH ĐỔI TÀI KHOẢN & HOÀN TIỀN ⚠🔥\n\nNhằm đảm bảo Workspace/Team hoạt động ổn định, Shop sẽ hạn chế việc thêm – xóa – thay đổi tài khoản liên tục. Seller vui lòng xác nhận chính xác email ChatGPT của khách trước khi mua.\n\n🫙 Đổi email & hoàn tiền — trong vòng 2 giờ tính từ thời điểm mua thành công.\n\n👉 Nhập nhầm email: hỗ trợ đổi sang đúng email.\n👉 Khách không chuyển tiền, không muốn sử dụng gói hoặc giao dịch không thành công: báo Shop để kích tài khoản và hoàn tiền về ví.\n👉 Nếu Shop đang offline, Seller chỉ cần báo lại trường hợp cần xử lý và mua đơn mới để giao khách ngay, không cần chờ. Khi online, Shop sẽ kiểm tra và hoàn tiền đơn cũ nếu đủ điều kiện.\n\n❌ Không hỗ trợ đổi tài khoản vì lý do chủ quan hoặc nhằm tiếp tục sử dụng giới hạn tính năng.\n\nKhông chấp nhận trường hợp khách đã sử dụng các tính năng nâng cao đến giới hạn rồi yêu cầu chuyển sang tài khoản khác thay vì chờ giới hạn được thiết lập lại. Shop có quyền từ chối nếu xác định yêu cầu đổi nhằm né giới hạn sử dụng, kể cả khi khách đưa ra lý do khác.\n\nNếu tài khoản ChatGPT/Gmail bị vô hiệu hóa hoặc phát sinh lỗi thực tế, vui lòng gửi thông tin/ảnh lỗi để Shop kiểm tra và xử lý theo chính sách bảo hành.\n\nBảo hành đầy đủ ≠ đổi tài khoản tùy ý. Việc hạn chế này nhằm tránh lạm dụng chính sách, giảm các thao tác thành viên bất thường và giúp Workspace hoạt động ổn định lâu dài cho tất cả Seller.\n\n👉 Hãy xác nhận chính xác email ChatGPT khách muốn sử dụng trước khi mua hàng.",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 47.384615,
-        "price_credit": 47.384615,
+        "price_vnd": 20.76923,
+        "price_credit": 20.76923,
         "in_stock": true
       },
       {
@@ -525,16 +524,6 @@
         "category_name": "",
         "price_vnd": 22.115384,
         "price_credit": 22.115384,
-        "in_stock": true
-      },
-      {
-        "id": "da7c3727c5345f8b",
-        "name": "Figma",
-        "description": "",
-        "category": "figma",
-        "category_name": "",
-        "price_vnd": 13.86,
-        "price_credit": 13.86,
         "in_stock": true
       },
       {
@@ -586,6 +575,16 @@
         "price_vnd": 9.6923,
         "price_credit": 9.6923,
         "in_stock": true
+      },
+      {
+        "id": "4a4ccddb1eb1972e",
+        "name": "NÂNG CẤP QUIZLET PLUS UNLIMITED 1 NĂM Bảo hành Full",
+        "description": "Gửi Tài khoản Và Mật Khẩu Qua",
+        "category": "learning",
+        "category_name": "",
+        "price_vnd": 6.692308,
+        "price_credit": 6.692308,
+        "in_stock": true
       }
     ]
   },
@@ -594,43 +593,43 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5484,
-      "total_tokens": 1699129670
+      "share": 0.544,
+      "total_tokens": 1700003978
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.3196,
-      "total_tokens": 990122557
+      "share": 0.3286,
+      "total_tokens": 1026860377
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.069,
-      "total_tokens": 213744246
+      "share": 0.0651,
+      "total_tokens": 203346719
     },
     {
       "rank": 4,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0276,
-      "total_tokens": 85649385
+      "share": 0.0273,
+      "total_tokens": 85319092
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Unknown",
-      "share": 0.0235,
-      "total_tokens": 72747737
+      "share": 0.0233,
+      "total_tokens": 72745044
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0043,
-      "total_tokens": 13437169
+      "total_tokens": 13423330
     },
     {
       "rank": 7,
@@ -651,7 +650,7 @@
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0007,
-      "total_tokens": 2277409
+      "total_tokens": 2139877
     },
     {
       "rank": 10,
