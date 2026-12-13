@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-13T15:25:22Z",
+  "synced_at": "2026-12-13T21:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -473,30 +473,30 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 725,
+    "total_skus": 735,
     "categories": {
-      "other": 318,
+      "other": 322,
       "gmail_hotmail": 103,
       "tiktok": 47,
-      "chatgpt_openai": 35,
+      "chatgpt_openai": 37,
       "social": 19,
       "vpn": 19,
+      "veo_gemini": 17,
       "ai_video_image": 16,
-      "capcut": 15,
       "eleven_suno": 15,
       "adobe": 14,
-      "office_cloud": 12,
-      "veo_gemini": 12,
+      "capcut": 13,
+      "office_cloud": 11,
       "telegram": 11,
       "zoom": 11,
       "minimax": 10,
       "streaming": 9,
+      "kling": 6,
       "learning": 6,
+      "netflix": 6,
       "workflow_comfyui": 6,
       "ai_chat": 5,
       "design_tools": 5,
-      "kling": 5,
-      "netflix": 5,
       "autodesk": 4,
       "gpm": 4,
       "duolingo": 3,
@@ -504,11 +504,12 @@
       "higgsfield": 3,
       "figma": 2,
       "vieon": 2,
-      "youtube": 2,
+      "meitu": 1,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
-      "wink": 1
+      "wink": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -668,64 +669,64 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5763,
-      "total_tokens": 1988028078
+      "share": 0.602,
+      "total_tokens": 2023376133
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.2849,
-      "total_tokens": 982929027
+      "share": 0.2617,
+      "total_tokens": 879458834
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0848,
-      "total_tokens": 292695624
+      "share": 0.0825,
+      "total_tokens": 277178343
     },
     {
       "rank": 4,
-      "model_name": "gpt-6-astra",
-      "vendor": "OpenAI",
-      "share": 0.022,
-      "total_tokens": 75797426
+      "model_name": "glm-5.3-flash",
+      "vendor": "Zhipu",
+      "share": 0.0216,
+      "total_tokens": 72742290
     },
     {
       "rank": 5,
-      "model_name": "glm-5.3-flash",
-      "vendor": "Unknown",
+      "model_name": "gpt-6-astra",
+      "vendor": "OpenAI",
       "share": 0.0211,
-      "total_tokens": 72745044
+      "total_tokens": 70765906
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0038,
-      "total_tokens": 13219884
+      "share": 0.0039,
+      "total_tokens": 13123815
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0028,
-      "total_tokens": 9766899
+      "share": 0.0029,
+      "total_tokens": 9766987
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
       "share": 0.0021,
-      "total_tokens": 7181286
+      "total_tokens": 7195895
     },
     {
       "rank": 9,
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0006,
-      "total_tokens": 2129305
+      "total_tokens": 2059444
     },
     {
       "rank": 10,
@@ -737,16 +738,8 @@
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "deepseek-v4.1-flash-uncensored",
-      "glm-5.3-flash",
-      "gpt-6.3-astra"
-    ],
-    "removed_models": [
-      "kling-v3.0-pro",
-      "video-magi-2-hd",
-      "video-magi-2-ultra-i2v"
-    ],
+    "added_models": [],
+    "removed_models": [],
     "price_changes": []
   }
 }
