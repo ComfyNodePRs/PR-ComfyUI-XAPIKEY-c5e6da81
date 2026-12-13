@@ -77,7 +77,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 > Automatically updated every 6 hours by [`.github/workflows/sync-live-catalog.yml`](.github/workflows/sync-live-catalog.yml) directly from `https://x-apikey.com` JSON endpoints.
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-12T21:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-13T09:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -105,13 +105,16 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 | `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0078 | 203 |
 | `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 109 |
 | `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0082 | 213 |
+| `kling-v3.0-pro` | Unknown | Standard | $0.9231 | 24,000 |
+| `video-magi-2-hd` | Unknown | Standard | $0.4615 | 12,000 |
+| `video-magi-2-ultra-i2v` | Unknown | Standard | $0.5769 | 15,000 |
 
 ### Unified Multimodal Capabilities
 
-- **Total Active Models:** `15` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
+- **Total Active Models:** `18` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `726` active SKUs across `34` categories
+- **Digital Storefront:** `727` active SKUs across `35` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

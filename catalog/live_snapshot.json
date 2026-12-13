@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T21:25:22Z",
+  "synced_at": "2026-12-13T09:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -302,6 +302,23 @@
       "cache_read_usd_per_million": 0.0
     },
     {
+      "id": "kling-v3.0-pro",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 24000,
+      "per_request_usd": 0.9231
+    },
+    {
       "id": "text-embedding-3-large",
       "category": "embedding",
       "vendor": "OpenAI",
@@ -340,10 +357,44 @@
       "input_usd_per_million": 0.013,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "video-magi-2-hd",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 12000,
+      "per_request_usd": 0.4615
+    },
+    {
+      "id": "video-magi-2-ultra-i2v",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 15000,
+      "per_request_usd": 0.5769
     }
   ],
   "summary": {
-    "total_models": 15,
+    "total_models": 18,
     "chat_models": [
       "deepseek-v4.1-flash-1017",
       "gpt-6-astra",
@@ -351,7 +402,10 @@
       "gpt-6.1-sol",
       "gpt-6.1-terra",
       "gpt-6.2-astra",
-      "gpt-6.2-sol"
+      "gpt-6.2-sol",
+      "kling-v3.0-pro",
+      "video-magi-2-hd",
+      "video-magi-2-ultra-i2v"
     ],
     "image_models": [
       "gpt-2.6-flare",
@@ -398,37 +452,38 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 726,
+    "total_skus": 727,
     "categories": {
-      "other": 317,
-      "gmail_hotmail": 104,
+      "other": 316,
+      "gmail_hotmail": 106,
       "tiktok": 47,
-      "chatgpt_openai": 38,
-      "social": 21,
-      "vpn": 19,
+      "chatgpt_openai": 35,
+      "vpn": 20,
+      "social": 19,
+      "ai_video_image": 16,
       "eleven_suno": 16,
-      "ai_video_image": 15,
+      "adobe": 14,
       "capcut": 14,
-      "adobe": 13,
       "office_cloud": 12,
       "telegram": 11,
+      "veo_gemini": 11,
       "zoom": 11,
       "minimax": 10,
       "streaming": 9,
-      "veo_gemini": 8,
       "kling": 6,
       "learning": 6,
-      "netflix": 6,
       "workflow_comfyui": 6,
       "ai_chat": 5,
       "design_tools": 5,
+      "netflix": 5,
       "autodesk": 4,
       "gpm": 4,
       "duolingo": 3,
       "grok": 3,
       "higgsfield": 3,
-      "vieon": 3,
       "meitu": 2,
+      "vieon": 2,
+      "figma": 1,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
@@ -527,6 +582,16 @@
         "in_stock": true
       },
       {
+        "id": "da7c3727c5345f8b",
+        "name": "Figma",
+        "description": "",
+        "category": "figma",
+        "category_name": "",
+        "price_vnd": 13.86,
+        "price_credit": 13.86,
+        "in_stock": true
+      },
+      {
         "id": "02e3d2866e2748a6",
         "name": "NG9 - CLONE FACEBOOK NAME Global - IP Global - Tạo thủ công qua SĐT CHANGE - VERY GMAIL - NO2FA - CÓ FILE BACKUP - Mặc định",
         "description": "",
@@ -575,16 +640,6 @@
         "price_vnd": 9.6923,
         "price_credit": 9.6923,
         "in_stock": true
-      },
-      {
-        "id": "4a4ccddb1eb1972e",
-        "name": "NÂNG CẤP QUIZLET PLUS UNLIMITED 1 NĂM Bảo hành Full",
-        "description": "Gửi Tài khoản Và Mật Khẩu Qua",
-        "category": "learning",
-        "category_name": "",
-        "price_vnd": 6.692308,
-        "price_credit": 6.692308,
-        "in_stock": true
       }
     ]
   },
@@ -593,57 +648,57 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.544,
-      "total_tokens": 1700003978
+      "share": 0.5484,
+      "total_tokens": 1774366865
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.3286,
-      "total_tokens": 1026860377
+      "share": 0.3092,
+      "total_tokens": 1000603247
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0651,
-      "total_tokens": 203346719
+      "share": 0.0838,
+      "total_tokens": 271305076
     },
     {
       "rank": 4,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0273,
-      "total_tokens": 85319092
+      "share": 0.0247,
+      "total_tokens": 79975001
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Unknown",
-      "share": 0.0233,
+      "share": 0.0225,
       "total_tokens": 72745044
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0043,
-      "total_tokens": 13423330
+      "share": 0.0041,
+      "total_tokens": 13385544
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0029,
-      "total_tokens": 8966130
+      "share": 0.0028,
+      "total_tokens": 8914626
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0023,
-      "total_tokens": 7193859
+      "share": 0.0022,
+      "total_tokens": 7171368
     },
     {
       "rank": 9,
@@ -656,13 +711,17 @@
       "rank": 10,
       "model_name": "hy4-flash",
       "vendor": "Unknown",
-      "share": 0.0005,
+      "share": 0.0004,
       "total_tokens": 1432092
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [],
+    "added_models": [
+      "kling-v3.0-pro",
+      "video-magi-2-hd",
+      "video-magi-2-ultra-i2v"
+    ],
     "removed_models": [],
     "price_changes": []
   }
