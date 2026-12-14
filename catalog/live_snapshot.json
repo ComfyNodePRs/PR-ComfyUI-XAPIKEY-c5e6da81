@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-14T03:25:21Z",
+  "synced_at": "2026-12-14T04:02:51Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -473,12 +473,12 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 737,
+    "total_skus": 736,
     "categories": {
       "other": 321,
       "gmail_hotmail": 103,
       "tiktok": 47,
-      "chatgpt_openai": 37,
+      "chatgpt_openai": 36,
       "social": 19,
       "capcut": 18,
       "veo_gemini": 17,
@@ -669,43 +669,43 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6325,
-      "total_tokens": 2140445203
+      "share": 0.6369,
+      "total_tokens": 2170705966
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.2353,
-      "total_tokens": 796313753
+      "share": 0.2321,
+      "total_tokens": 790879772
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0816,
-      "total_tokens": 276101537
+      "share": 0.081,
+      "total_tokens": 275913193
     },
     {
       "rank": 4,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0215,
+      "share": 0.0213,
       "total_tokens": 72742628
     },
     {
       "rank": 5,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0189,
-      "total_tokens": 64083191
+      "share": 0.0186,
+      "total_tokens": 63420763
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0036,
-      "total_tokens": 12335455
+      "total_tokens": 12242335
     },
     {
       "rank": 7,
@@ -719,14 +719,14 @@
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
       "share": 0.002,
-      "total_tokens": 6721917
+      "total_tokens": 6723767
     },
     {
       "rank": 9,
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0006,
-      "total_tokens": 2002210
+      "total_tokens": 2006608
     },
     {
       "rank": 10,
