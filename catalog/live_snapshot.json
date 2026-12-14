@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-14T15:25:21Z",
+  "synced_at": "2026-12-14T21:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -473,53 +473,53 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 742,
+    "total_skus": 769,
     "categories": {
-      "other": 322,
-      "gmail_hotmail": 103,
-      "tiktok": 58,
-      "chatgpt_openai": 33,
-      "vpn": 20,
-      "social": 19,
-      "capcut": 15,
+      "other": 327,
+      "gmail_hotmail": 105,
+      "tiktok": 59,
+      "chatgpt_openai": 36,
+      "vpn": 26,
+      "social": 21,
+      "veo_gemini": 17,
+      "adobe": 14,
+      "capcut": 14,
       "eleven_suno": 14,
-      "veo_gemini": 14,
-      "adobe": 13,
       "ai_video_image": 13,
       "office_cloud": 12,
       "telegram": 11,
       "zoom": 11,
       "minimax": 10,
       "streaming": 9,
+      "learning": 7,
+      "netflix": 7,
       "ai_chat": 6,
-      "learning": 6,
-      "netflix": 6,
+      "meitu": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "kling": 5,
-      "meitu": 5,
       "autodesk": 4,
       "gpm": 4,
+      "grok": 4,
       "duolingo": 3,
-      "grok": 3,
       "higgsfield": 3,
       "figma": 2,
       "vieon": 2,
+      "youtube": 2,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
-      "wink": 1,
-      "youtube": 1
+      "wink": 1
     },
     "sample_skus": [
       {
-        "id": "08b1a726a1c6b315",
-        "name": "Adobe - Full app 100gb 4M (W4M)",
-        "description": "📝 Product Description\nAdobe Cloud Pro Full App 100GB 4 Months\nPersonal Account\nEmail | Email Password | Adobe Password\nExpiration Date: 4 months\nMaximum 2 devices\nIf the package is lost during use, please message me to get a new account\nImportant Note: Do not change the email address, only change the Adobe password. If a change of email address is detected, we will not provide warranty service.\nIf the package is lost and we find it was due to using more than 2 devices, the warranty will be void. Please note this, shops.",
+        "id": "085a1566cb692f50",
+        "name": "Adobe Express 12M",
+        "description": "⚠ If you encounter a region restriction or region mismatch error, connect to an Indian VPN and try again",
         "category": "adobe",
         "category_name": "",
-        "price_vnd": 42.4695,
-        "price_credit": 42.4695,
+        "price_vnd": 0.72,
+        "price_credit": 0.72,
         "in_stock": true
       },
       {
@@ -633,13 +633,13 @@
         "in_stock": true
       },
       {
-        "id": "7db6c5602b6694f4",
-        "name": "Grok Plus 1-3 tháng Không bảo hành",
-        "description": "Hàng trâu ổn định, anh em cần bảo hành dài ngày cứ nhắn em\nMail | Pass\nĐược change mail và pass\nKhông hủy kết nối với X\nLogin check gói hết bảo hành\n\nNếu giao diện không hiển thị chỗ tạo video thì các bác vào link này tạo video vì grok nó đang update nên giao diện không hiển thị:\nhttps://grok.com/imagine/saved\ntạo luôn tại mục chat",
+        "id": "4517cc2273bcbc6e",
+        "name": "🔥 Grok - Grok super 1M (W2D)",
+        "description": "Pre-provided account\nPackage warranty only, no warranty for other issues\nIn-app iOS instructions, orders need to be placed in advance (within 1 hour - 24 hours, cannot be canceled during the process)",
         "category": "grok",
         "category_name": "😐 Grok",
-        "price_vnd": 6,
-        "price_credit": 6,
+        "price_vnd": 49.112,
+        "price_credit": 49.112,
         "in_stock": true
       },
       {
@@ -669,71 +669,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6609,
-      "total_tokens": 2434180295
+      "share": 0.6497,
+      "total_tokens": 2486167617
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.2021,
-      "total_tokens": 744406231
+      "share": 0.2081,
+      "total_tokens": 796258311
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0752,
-      "total_tokens": 277131726
+      "share": 0.0728,
+      "total_tokens": 278760049
     },
     {
       "rank": 4,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0268,
+      "share": 0.0258,
       "total_tokens": 98534173
     },
     {
       "rank": 5,
-      "model_name": "gpt-6-astra",
-      "vendor": "OpenAI",
-      "share": 0.0153,
-      "total_tokens": 56509458
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
+      "share": 0.0202,
+      "total_tokens": 77307840
     },
     {
       "rank": 6,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0093,
-      "total_tokens": 34151279
+      "model_name": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "share": 0.014,
+      "total_tokens": 53759431
     },
     {
       "rank": 7,
-      "model_name": "gpt-6-luna",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0036,
-      "total_tokens": 13440678
+      "share": 0.0035,
+      "total_tokens": 13381042
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0036,
-      "total_tokens": 13381042
+      "share": 0.0028,
+      "total_tokens": 10792127
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
       "share": 0.0018,
-      "total_tokens": 6755467
+      "total_tokens": 6763025
     },
     {
       "rank": 10,
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
-      "share": 0.0006,
-      "total_tokens": 2105597
+      "share": 0.0005,
+      "total_tokens": 2076160
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
