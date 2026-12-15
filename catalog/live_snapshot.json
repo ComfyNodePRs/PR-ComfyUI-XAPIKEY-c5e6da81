@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-15T03:25:22Z",
+  "synced_at": "2026-12-15T09:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -473,31 +473,31 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 778,
+    "total_skus": 769,
     "categories": {
       "other": 329,
-      "gmail_hotmail": 107,
+      "gmail_hotmail": 104,
       "tiktok": 58,
-      "chatgpt_openai": 35,
-      "vpn": 27,
+      "chatgpt_openai": 37,
+      "vpn": 26,
       "social": 21,
-      "capcut": 19,
-      "veo_gemini": 18,
-      "adobe": 14,
-      "eleven_suno": 14,
-      "ai_video_image": 13,
+      "capcut": 17,
+      "veo_gemini": 17,
+      "ai_video_image": 14,
+      "adobe": 13,
+      "eleven_suno": 13,
       "office_cloud": 12,
       "telegram": 11,
       "zoom": 11,
       "minimax": 10,
       "streaming": 9,
       "learning": 7,
-      "netflix": 7,
       "ai_chat": 6,
-      "meitu": 6,
+      "netflix": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "kling": 5,
+      "meitu": 5,
       "autodesk": 4,
       "gpm": 4,
       "grok": 4,
@@ -505,11 +505,11 @@
       "higgsfield": 3,
       "figma": 2,
       "vieon": 2,
-      "youtube": 2,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
-      "wink": 1
+      "wink": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -669,71 +669,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6506,
-      "total_tokens": 2564678613
+      "share": 0.6404,
+      "total_tokens": 2673096734
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.2016,
-      "total_tokens": 794905700
+      "share": 0.1809,
+      "total_tokens": 755319158
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0715,
-      "total_tokens": 282043541
+      "share": 0.0679,
+      "total_tokens": 283576851
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0284,
-      "total_tokens": 111954765
+      "share": 0.0655,
+      "total_tokens": 273418690
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0248,
+      "share": 0.0235,
       "total_tokens": 97914184
     },
     {
       "rank": 6,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0132,
-      "total_tokens": 52209590
+      "share": 0.0123,
+      "total_tokens": 51212140
     },
     {
       "rank": 7,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0035,
-      "total_tokens": 13604623
+      "total_tokens": 14698838
     },
     {
       "rank": 8,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0034,
-      "total_tokens": 13381042
+      "share": 0.0032,
+      "total_tokens": 13381060
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0017,
-      "total_tokens": 6763025
+      "share": 0.0016,
+      "total_tokens": 6810264
     },
     {
       "rank": 10,
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0005,
-      "total_tokens": 2060256
+      "total_tokens": 2140649
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
