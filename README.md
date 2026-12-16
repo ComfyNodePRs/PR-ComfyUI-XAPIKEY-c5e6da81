@@ -77,7 +77,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 > Automatically updated every 6 hours by [`.github/workflows/sync-live-catalog.yml`](.github/workflows/sync-live-catalog.yml) directly from `https://x-apikey.com` JSON endpoints.
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-16T03:25:39Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-16T09:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -95,6 +95,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 | `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.8000 | $4.0000 | $0.0400 | 20,800 | 104,000 |
 | `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.2000 | $1.0000 | $0.0100 | 5,200 | 26,000 |
 | `gpt-6.3-astra` | chat | OpenAI | 1,048,576 | $0.8000 | $4.0000 | $0.0400 | 20,800 | 104,000 |
+| `hy4-flash` | chat | Tencent | 1,048,576 | $0.0150 | $0.0900 | $0.0060 | 390 | 2,340 |
 | `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
 | `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
 | `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
@@ -104,17 +105,33 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 
 | Model ID | Vendor | 4K | Price ($/req) | Price (VND/req) |
 | :--- | :--- | :---: | ---: | ---: |
+| `ace-music-v1-flash-4m` | Anthropic | Standard | $0.0300 | 780 |
+| `flux.2-2k` | Anthropic | Standard | $0.0200 | 520 |
 | `gpt-2.6-flare` | OpenAI | Standard | $0.0038 | 99 |
 | `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0078 | 203 |
 | `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 109 |
 | `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0082 | 213 |
+| `ideogram-4.6-4k` | Anthropic | Yes | $0.0250 | 650 |
+| `ltx-2.5` | Anthropic | Standard | $0.0400 | 1,040 |
+| `magi-2` | Anthropic | Standard | $0.0500 | 1,300 |
+| `minimax-h3-image-4k` | Anthropic | Yes | $0.0200 | 520 |
+| `minimax-h3-video-1080p` | Anthropic | Standard | $0.0600 | 1,560 |
+| `qwen-image-2.1-2k` | Anthropic | Standard | $0.0150 | 390 |
+| `voxcpm-tts-60s` | Anthropic | Standard | $0.0050 | 130 |
+| `wan-2.2-14b-1080p` | Anthropic | Standard | $0.0500 | 1,300 |
+| `xmusic-plus` | Anthropic | Standard | $0.0500 | 1,300 |
+| `xmusic-pro` | Anthropic | Standard | $0.0800 | 2,080 |
+| `xvoice-plus` | Anthropic | Standard | $0.0040 | 104 |
+| `xvoice-pro` | Anthropic | Standard | $0.0100 | 260 |
+| `xvoice-pro-flash` | Anthropic | Standard | $0.0060 | 156 |
+| `xvoice-standard` | Anthropic | Standard | $0.0020 | 52 |
 
 ### Unified Multimodal Capabilities
 
-- **Total Active Models:** `18` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
+- **Total Active Models:** `35` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `772` active SKUs across `35` categories
+- **Digital Storefront:** `751` active SKUs across `35` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

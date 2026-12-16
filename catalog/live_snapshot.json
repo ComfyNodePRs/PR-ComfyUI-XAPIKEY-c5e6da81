@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T03:25:39Z",
+  "synced_at": "2026-12-16T09:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -25,6 +25,22 @@
     "summary": "Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure."
   },
   "models": [
+    {
+      "id": "ace-music-v1-flash-4m",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 780,
+      "per_request_usd": 0.03
+    },
     {
       "id": "deepseek-v4.1-flash-1017",
       "category": "chat",
@@ -72,6 +88,23 @@
       "input_usd_per_million": 0.44,
       "output_usd_per_million": 1.32,
       "cache_read_usd_per_million": 0.014
+    },
+    {
+      "id": "flux.2-2k",
+      "category": "image",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
     },
     {
       "id": "glm-5.3-flash",
@@ -334,6 +367,47 @@
       "cache_read_usd_per_million": 0.04
     },
     {
+      "id": "hy4-flash",
+      "category": "chat",
+      "vendor": "Tencent",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 156,
+      "input_usd_per_million": 0.015,
+      "output_usd_per_million": 0.09,
+      "cache_read_usd_per_million": 0.006
+    },
+    {
+      "id": "ideogram-4.6-4k",
+      "category": "image",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 650,
+      "per_request_usd": 0.025
+    },
+    {
       "id": "jev-1.13",
       "category": "decision",
       "vendor": "Jev",
@@ -374,6 +448,91 @@
       "cache_read_usd_per_million": 0.0
     },
     {
+      "id": "ltx-2.5",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1040,
+      "per_request_usd": 0.04
+    },
+    {
+      "id": "magi-2",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
+    },
+    {
+      "id": "minimax-h3-image-4k",
+      "category": "image",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
+    },
+    {
+      "id": "minimax-h3-video-1080p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1560,
+      "per_request_usd": 0.06
+    },
+    {
+      "id": "qwen-image-2.1-2k",
+      "category": "image",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 390,
+      "per_request_usd": 0.015
+    },
+    {
       "id": "text-embedding-3-large",
       "category": "embedding",
       "vendor": "OpenAI",
@@ -412,11 +571,141 @@
       "input_usd_per_million": 0.013,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "voxcpm-tts-60s",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 130,
+      "per_request_usd": 0.005
+    },
+    {
+      "id": "wan-2.2-14b-1080p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
+    },
+    {
+      "id": "xmusic-plus",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
+    },
+    {
+      "id": "xmusic-pro",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 2080,
+      "per_request_usd": 0.08
+    },
+    {
+      "id": "xvoice-plus",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 104,
+      "per_request_usd": 0.004
+    },
+    {
+      "id": "xvoice-pro",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 260,
+      "per_request_usd": 0.01
+    },
+    {
+      "id": "xvoice-pro-flash",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 156,
+      "per_request_usd": 0.006
+    },
+    {
+      "id": "xvoice-standard",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 52,
+      "per_request_usd": 0.002
     }
   ],
   "summary": {
-    "total_models": 18,
+    "total_models": 35,
     "chat_models": [
+      "ace-music-v1-flash-4m",
       "deepseek-v4.1-flash-1017",
       "deepseek-v4.1-flash-uncensored",
       "glm-5.3-flash",
@@ -426,13 +715,29 @@
       "gpt-6.1-terra",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
-      "gpt-6.3-astra"
+      "gpt-6.3-astra",
+      "hy4-flash",
+      "ltx-2.5",
+      "magi-2",
+      "minimax-h3-video-1080p",
+      "voxcpm-tts-60s",
+      "wan-2.2-14b-1080p",
+      "xmusic-plus",
+      "xmusic-pro",
+      "xvoice-plus",
+      "xvoice-pro",
+      "xvoice-pro-flash",
+      "xvoice-standard"
     ],
     "image_models": [
+      "flux.2-2k",
       "gpt-2.6-flare",
       "gpt-2.6-flare-4k",
       "gpt-2.6-sunburst",
-      "gpt-2.6-sunburst-4k"
+      "gpt-2.6-sunburst-4k",
+      "ideogram-4.6-4k",
+      "minimax-h3-image-4k",
+      "qwen-image-2.1-2k"
     ],
     "embedding_models": [
       "text-embedding-3-large",
@@ -473,38 +778,38 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 772,
+    "total_skus": 751,
     "categories": {
-      "other": 326,
-      "gmail_hotmail": 104,
+      "other": 314,
+      "gmail_hotmail": 102,
       "tiktok": 58,
-      "chatgpt_openai": 38,
-      "vpn": 26,
+      "chatgpt_openai": 41,
+      "vpn": 29,
       "social": 21,
-      "veo_gemini": 19,
-      "capcut": 17,
-      "adobe": 14,
-      "ai_video_image": 14,
+      "capcut": 15,
+      "veo_gemini": 15,
+      "adobe": 13,
+      "ai_video_image": 13,
       "eleven_suno": 13,
-      "office_cloud": 12,
       "telegram": 11,
-      "minimax": 10,
-      "zoom": 10,
-      "meitu": 9,
+      "zoom": 11,
+      "meitu": 10,
+      "office_cloud": 10,
+      "minimax": 9,
       "streaming": 8,
       "learning": 7,
-      "ai_chat": 6,
       "netflix": 6,
       "workflow_comfyui": 6,
+      "ai_chat": 5,
       "design_tools": 5,
       "kling": 5,
-      "autodesk": 4,
       "gpm": 4,
       "grok": 4,
       "duolingo": 3,
       "higgsfield": 3,
       "figma": 2,
       "vieon": 2,
+      "autodesk": 1,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
@@ -523,13 +828,13 @@
         "in_stock": true
       },
       {
-        "id": "0551db2e3ca03ac1",
-        "name": "LOVABLE PRO REDEEM 1 NĂM",
-        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
+        "id": "0bc47cc640aecd45",
+        "name": "Replit Core 12m FW",
+        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
         "category": "ai_chat",
-        "category_name": "💡 AI Chat",
-        "price_vnd": 73.187692,
-        "price_credit": 73.187692,
+        "category_name": "",
+        "price_vnd": 34.3735,
+        "price_credit": 34.3735,
         "in_stock": true
       },
       {
@@ -669,64 +974,64 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.7112,
-      "total_tokens": 3064388765
+      "share": 0.7329,
+      "total_tokens": 3234387166
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.102,
-      "total_tokens": 439597492
+      "share": 0.0851,
+      "total_tokens": 375371762
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0762,
-      "total_tokens": 328451268
+      "share": 0.076,
+      "total_tokens": 335320063
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.067,
-      "total_tokens": 288485429
+      "share": 0.0663,
+      "total_tokens": 292389432
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0227,
-      "total_tokens": 97913910
+      "share": 0.0222,
+      "total_tokens": 98132159
     },
     {
       "rank": 6,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0105,
-      "total_tokens": 45234288
+      "share": 0.0085,
+      "total_tokens": 37504645
     },
     {
       "rank": 7,
-      "model_name": "gpt-6-luna",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0034,
-      "total_tokens": 14659855
+      "share": 0.003,
+      "total_tokens": 13381060
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0031,
-      "total_tokens": 13381060
+      "share": 0.0024,
+      "total_tokens": 10623417
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
       "share": 0.0016,
-      "total_tokens": 6850217
+      "total_tokens": 6868808
     },
     {
       "rank": 10,
@@ -738,7 +1043,25 @@
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [],
+    "added_models": [
+      "ace-music-v1-flash-4m",
+      "flux.2-2k",
+      "hy4-flash",
+      "ideogram-4.6-4k",
+      "ltx-2.5",
+      "magi-2",
+      "minimax-h3-image-4k",
+      "minimax-h3-video-1080p",
+      "qwen-image-2.1-2k",
+      "voxcpm-tts-60s",
+      "wan-2.2-14b-1080p",
+      "xmusic-plus",
+      "xmusic-pro",
+      "xvoice-plus",
+      "xvoice-pro",
+      "xvoice-pro-flash",
+      "xvoice-standard"
+    ],
     "removed_models": [],
     "price_changes": []
   }
