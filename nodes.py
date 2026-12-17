@@ -15,14 +15,17 @@ import base64
 from datetime import datetime, timezone
 import hashlib
 import io
+import ipaddress
 import json
 import os
 from pathlib import Path
 import re
+import socket
 import ssl
 import time
 from typing import Any
 import urllib.error
+import urllib.parse
 import urllib.request
 
 import numpy as np
@@ -37,6 +40,12 @@ XVOICE_TTS_URL = f"{ORIGIN}/api/xvoice/tts"
 
 USER_AGENT = "ComfyUI-XAPIKEY/0.1.0 (+https://x-apikey.com)"
 SNAPSHOT_PATH = Path(__file__).resolve().parent / "catalog" / "live_snapshot.json"
+SETTINGS_PATH = Path(__file__).resolve().parent / "settings.json"
+
+OFFICIAL_API_HOSTS: frozenset[str] = frozenset({"api.x-apikey.com", "x-apikey.com"})
+OFFICIAL_IMAGE_HOST_SUFFIXES: tuple[str, ...] = ("x-apikey.com",)
+MAX_IMAGE_DOWNLOAD_BYTES = 50 * 1024 * 1024
+MAX_REDIRECTS = 5
 
 DEFAULT_CHAT_MODEL = "deepseek-v4.1-flash-1017"
 DEFAULT_IMAGE_MODEL = "gpt-2.6-flare-4k"
@@ -84,15 +93,207 @@ def classify_model_category(raw_model: dict[str, Any]) -> str:
     return "chat"
 
 
-def _http_get_json(url: str, timeout: float = 4.0) -> Any:
-    """Fetch JSON over HTTPS using stdlib urllib with safe timeout and Cloudflare-friendly UA."""
+def _normalize_host_list(raw: Any) -> frozenset[str]:
+    """Normalize a list of configured hostnames from settings.json into lowercase hostnames."""
+    if not isinstance(raw, list):
+        return frozenset()
+    hosts: set[str] = set()
+    for item in raw:
+        if not isinstance(item, str):
+            continue
+        candidate = item.strip().lower().rstrip(".")
+        if not candidate:
+            continue
+        if "://" in candidate:
+            parsed = urllib.parse.urlparse(candidate)
+            candidate = (parsed.hostname or "").strip().lower().rstrip(".")
+        else:
+            # Strip optional :port while keeping raw host check strict.
+            candidate = candidate.split("/", 1)[0].split(":", 1)[0].strip().rstrip(".")
+        if candidate:
+            hosts.add(candidate)
+    return frozenset(hosts)
+
+
+def _load_operator_settings() -> tuple[frozenset[str], frozenset[str]]:
+    """Read operator-managed host allowlists from settings.json on disk (never from workflow inputs)."""
+    if not SETTINGS_PATH.exists():
+        return frozenset(), frozenset()
+    try:
+        data = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return frozenset(), frozenset()
+    if not isinstance(data, dict):
+        return frozenset(), frozenset()
+    return (
+        _normalize_host_list(data.get("allowed_api_hosts")),
+        _normalize_host_list(data.get("allowed_image_hosts")),
+    )
+
+
+def _is_public_ip(ip_str: str) -> bool:
+    """Return True only when ip_str is a globally routable IP address."""
+    try:
+        ip = ipaddress.ip_address(ip_str.split("%", 1)[0])
+    except ValueError:
+        return False
+    return bool(ip.is_global)
+
+
+def _host_allowed(
+    host: str,
+    exact_hosts: frozenset[str],
+    allowed_suffixes: tuple[str, ...] = (),
+) -> bool:
+    """Check whether normalized hostname matches an exact allowlisted host or suffix."""
+    normalized = host.strip().lower().rstrip(".")
+    if not normalized:
+        return False
+    if normalized in exact_hosts:
+        return True
+    for suffix in allowed_suffixes:
+        s = suffix.strip().lower().lstrip(".")
+        if normalized == s or normalized.endswith(f".{s}"):
+            return True
+    return False
+
+
+def _assert_host_resolves_public(host: str, port: int = 443) -> None:
+    """Reject raw IP literals and ensure every DNS resolution target is a globally routable IP."""
+    normalized = host.strip().lower().rstrip(".")
+    if not normalized:
+        raise ValueError("URL hostname is empty.")
+    try:
+        ipaddress.ip_address(normalized)
+    except ValueError:
+        pass
+    else:
+        raise ValueError(f"Direct IP literal hosts are not allowed: {normalized}")
+
+    try:
+        infos = socket.getaddrinfo(normalized, port, type=socket.SOCK_STREAM)
+    except OSError as exc:
+        raise RuntimeError(f"Failed to resolve host '{normalized}': {exc}") from None
+
+    resolved_ips: list[str] = []
+    for info in infos:
+        sockaddr = info[4]
+        if isinstance(sockaddr, tuple) and sockaddr:
+            resolved_ips.append(str(sockaddr[0]))
+
+    if not resolved_ips:
+        raise ValueError(f"Host '{normalized}' did not resolve to any IP addresses.")
+    for ip_str in resolved_ips:
+        if not _is_public_ip(ip_str):
+            raise ValueError(f"Blocked non-public IP resolution for host '{normalized}': {ip_str}")
+
+
+def _parse_https_url(url: str, *, allow_query_or_fragment: bool) -> urllib.parse.ParseResult:
+    """Parse URL and enforce HTTPS with no embedded credentials."""
+    raw = (url or "").strip()
+    if not raw:
+        raise ValueError("URL must not be empty.")
+    parsed = urllib.parse.urlparse(raw)
+    if parsed.scheme.lower() != "https":
+        raise ValueError(f"Only HTTPS URLs are permitted (got scheme '{parsed.scheme or 'none'}').")
+    if parsed.username is not None or parsed.password is not None:
+        raise ValueError("URLs containing embedded credentials are not permitted.")
+    if not parsed.hostname:
+        raise ValueError("URL is missing a hostname.")
+    if not allow_query_or_fragment and (parsed.query or parsed.fragment or parsed.params):
+        raise ValueError("api_base must not contain query parameters, params, or fragments.")
+    return parsed
+
+
+def validate_api_base(api_base: str | None) -> tuple[str, bool]:
+    """
+    Validate api_base against official X-APIKEY hosts or operator-configured settings.json hosts.
+    Returns (normalized_base_url, is_official_host).
+    """
+    candidate = (api_base or DEFAULT_API_BASE).strip() or DEFAULT_API_BASE
+    parsed = _parse_https_url(candidate, allow_query_or_fragment=False)
+    host = (parsed.hostname or "").strip().lower().rstrip(".")
+    is_official = host in OFFICIAL_API_HOSTS
+    operator_api_hosts, _ = _load_operator_settings()
+    if not is_official and not _host_allowed(host, operator_api_hosts):
+        raise ValueError(
+            f"Untrusted api_base host '{host}'. Requests are restricted to official X-APIKEY hosts "
+            f"({', '.join(sorted(OFFICIAL_API_HOSTS))}) or hosts configured in {SETTINGS_PATH.name}."
+        )
+    _assert_host_resolves_public(host, parsed.port or 443)
+    clean_path = (parsed.path or "").rstrip("/")
+    clean_url = urllib.parse.urlunparse(("https", parsed.netloc, clean_path, "", "", ""))
+    return clean_url, is_official
+
+
+def validate_image_url(url: str, *, extra_allowed_hosts: frozenset[str] = frozenset()) -> str:
+    """Validate an image download URL over HTTPS against allowlisted public hosts."""
+    parsed = _parse_https_url(url, allow_query_or_fragment=True)
+    host = (parsed.hostname or "").strip().lower().rstrip(".")
+    operator_api_hosts, operator_image_hosts = _load_operator_settings()
+    allowed_exact = OFFICIAL_API_HOSTS | operator_api_hosts | operator_image_hosts | extra_allowed_hosts
+    if not _host_allowed(host, allowed_exact, OFFICIAL_IMAGE_HOST_SUFFIXES):
+        raise ValueError(
+            f"Blocked image download from untrusted host '{host}'. Only HTTPS downloads from "
+            f"X-APIKEY hosts or allowlisted hosts in {SETTINGS_PATH.name} are permitted."
+        )
+    _assert_host_resolves_public(host, parsed.port or 443)
+    return (url or "").strip()
+
+
+class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):
+    """Refuse all HTTP redirects on authenticated API requests so keys are never forwarded."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # type: ignore[override]
+        raise RuntimeError(f"Refusing HTTP {code} redirect on authenticated API request.")
+
+
+class _SafeImageRedirectHandler(urllib.request.HTTPRedirectHandler):
+    """Re-validate every redirect hop for HTTPS + host allowlist + public IP and strip credentials."""
+
+    def __init__(self, extra_allowed_hosts: frozenset[str] = frozenset()) -> None:
+        self.extra_allowed_hosts = extra_allowed_hosts
+        self.redirect_count = 0
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # type: ignore[override]
+        self.redirect_count += 1
+        if self.redirect_count > MAX_REDIRECTS:
+            raise RuntimeError(f"Exceeded maximum redirect limit ({MAX_REDIRECTS}) while downloading image.")
+        target = urllib.parse.urljoin(req.full_url, str(newurl))
+        validate_image_url(target, extra_allowed_hosts=self.extra_allowed_hosts)
+        next_req = super().redirect_request(req, fp, code, msg, headers, target)
+        if next_req is not None:
+            for hdr_name in ("Authorization", "authorization", "X-Api-Key", "x-api-key"):
+                next_req.remove_header(hdr_name)
+        return next_req
+
+
+def _build_https_opener(redirect_handler: urllib.request.BaseHandler) -> urllib.request.OpenerDirector:
+    """Construct an OpenerDirector restricted strictly to HTTPS (no http://, file://, ftp://)."""
     ctx = ssl.create_default_context()
+    opener = urllib.request.OpenerDirector()
+    opener.add_handler(urllib.request.HTTPSHandler(context=ctx))
+    opener.add_handler(redirect_handler)
+    opener.add_handler(urllib.request.HTTPErrorProcessor())
+    opener.add_handler(urllib.request.HTTPDefaultErrorHandler())
+    return opener
+
+
+def _http_get_json(url: str, timeout: float = 4.0) -> Any:
+    """Fetch JSON over HTTPS using an HTTPS-only opener with Cloudflare-friendly UA."""
+    parsed = _parse_https_url(url, allow_query_or_fragment=True)
+    host = (parsed.hostname or "").strip().lower().rstrip(".")
+    operator_api_hosts, _ = _load_operator_settings()
+    if not _host_allowed(host, OFFICIAL_API_HOSTS | operator_api_hosts):
+        raise ValueError(f"Refusing JSON GET to untrusted host '{host}'.")
+    _assert_host_resolves_public(host, parsed.port or 443)
     headers = {
         "Accept": "application/json",
         "User-Agent": USER_AGENT,
     }
     req = urllib.request.Request(url, headers=headers, method="GET")
-    with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
+    opener = _build_https_opener(_NoRedirectHandler())
+    with opener.open(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -102,8 +303,14 @@ def _http_post_json(
     headers: dict[str, str],
     timeout: float = 90.0,
 ) -> dict[str, Any]:
-    """Send JSON POST request and return parsed JSON object without leaking credentials."""
-    ctx = ssl.create_default_context()
+    """Send JSON POST over HTTPS to a validated host with redirects disabled."""
+    parsed = _parse_https_url(url, allow_query_or_fragment=False)
+    host = (parsed.hostname or "").strip().lower().rstrip(".")
+    operator_api_hosts, _ = _load_operator_settings()
+    if not _host_allowed(host, OFFICIAL_API_HOSTS | operator_api_hosts):
+        raise ValueError(f"Refusing authenticated POST to untrusted host '{host}'.")
+    _assert_host_resolves_public(host, parsed.port or 443)
+
     req_headers = {
         "Content-Type": "application/json",
         "Accept": "application/json",
@@ -112,8 +319,9 @@ def _http_post_json(
     req_headers.update(headers)
     body_bytes = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     req = urllib.request.Request(url, data=body_bytes, headers=req_headers, method="POST")
+    opener = _build_https_opener(_NoRedirectHandler())
     try:
-        with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
+        with opener.open(req, timeout=timeout) as resp:
             raw_text = resp.read().decode("utf-8")
             return json.loads(raw_text)
     except urllib.error.HTTPError as exc:
@@ -129,12 +337,28 @@ def _http_post_json(
         raise RuntimeError(f"X-APIKEY network error calling {url}: {exc.reason}") from None
 
 
-def _http_get_bytes(url: str, timeout: float = 60.0) -> bytes:
-    """Download binary content (e.g. generated image URL) over HTTPS."""
-    ctx = ssl.create_default_context()
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT}, method="GET")
-    with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
-        return resp.read()
+def _http_get_bytes(
+    url: str,
+    timeout: float = 60.0,
+    *,
+    extra_allowed_hosts: frozenset[str] = frozenset(),
+) -> bytes:
+    """Download binary content over HTTPS from allowlisted hosts (including redirect hops)."""
+    safe_url = validate_image_url(url, extra_allowed_hosts=extra_allowed_hosts)
+    req = urllib.request.Request(safe_url, headers={"User-Agent": USER_AGENT}, method="GET")
+    opener = _build_https_opener(_SafeImageRedirectHandler(extra_allowed_hosts=extra_allowed_hosts))
+    try:
+        with opener.open(req, timeout=timeout) as resp:
+            final_url = resp.geturl() if hasattr(resp, "geturl") else safe_url
+            validate_image_url(final_url, extra_allowed_hosts=extra_allowed_hosts)
+            raw = resp.read(MAX_IMAGE_DOWNLOAD_BYTES + 1)
+            if len(raw) > MAX_IMAGE_DOWNLOAD_BYTES:
+                raise RuntimeError(f"Image response exceeded {MAX_IMAGE_DOWNLOAD_BYTES} bytes limit.")
+            return raw
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError(f"X-APIKEY HTTP {exc.code} downloading image from {safe_url}: {exc.reason}") from None
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"X-APIKEY network error downloading image: {exc.reason}") from None
 
 
 def _load_local_snapshot() -> dict[str, Any] | None:
@@ -373,18 +597,24 @@ def get_active_image_models() -> tuple[list[str], str]:
     return models, default_model
 
 
-def resolve_api_key(node_api_key: str | None = None) -> str:
-    """Resolve X-APIKEY API key from widget input or XAPIKEY_API_KEY environment variable."""
+def resolve_api_key(node_api_key: str | None = None, *, allow_env: bool = True) -> str:
+    """Resolve X-APIKEY API key from widget input or XAPIKEY_API_KEY (official hosts only)."""
     candidate = (node_api_key or "").strip()
-    if not candidate:
-        candidate = os.environ.get("XAPIKEY_API_KEY", "").strip()
-    if not candidate:
-        raise ValueError(
-            "X-APIKEY API key is required. Paste your key into the 'api_key' node input "
-            "or set the XAPIKEY_API_KEY environment variable. Get a self-serve Pay-As-You-Go "
-            "key starting from ~$1 USD (1 credit = 1,000 VND) at https://x-apikey.com"
-        )
-    return candidate
+    if candidate:
+        return candidate
+    env_key = os.environ.get("XAPIKEY_API_KEY", "").strip()
+    if env_key:
+        if not allow_env:
+            raise ValueError(
+                "Refusing to send XAPIKEY_API_KEY environment variable to a non-official host. "
+                "Provide an explicit 'api_key' widget value or use https://api.x-apikey.com/v1."
+            )
+        return env_key
+    raise ValueError(
+        "X-APIKEY API key is required. Paste your key into the 'api_key' node input "
+        "or set the XAPIKEY_API_KEY environment variable. Get a self-serve Pay-As-You-Go "
+        "key starting from ~$1 USD (1 credit = 1,000 VND) at https://x-apikey.com"
+    )
 
 
 def resolve_output_directory(custom_dir: str | None = None) -> Path:
@@ -497,8 +727,8 @@ class XApiKeyChatLLM:
         api_base: str = DEFAULT_API_BASE,
         seed: int = 0,
     ) -> tuple[str]:
-        key = resolve_api_key(api_key)
-        base_url = (api_base or DEFAULT_API_BASE).strip().rstrip("/")
+        base_url, is_official = validate_api_base(api_base)
+        key = resolve_api_key(api_key, allow_env=is_official)
         endpoint = f"{base_url}/chat/completions"
 
         messages: list[dict[str, str]] = []
@@ -596,8 +826,8 @@ class XApiKeyImage4K:
         api_base: str = DEFAULT_API_BASE,
         seed: int = 0,
     ) -> tuple[Any]:
-        key = resolve_api_key(api_key)
-        base_url = (api_base or DEFAULT_API_BASE).strip().rstrip("/")
+        base_url, is_official = validate_api_base(api_base)
+        key = resolve_api_key(api_key, allow_env=is_official)
         endpoint = f"{base_url}/images/generations"
 
         payload: dict[str, Any] = {
@@ -620,6 +850,9 @@ class XApiKeyImage4K:
         if not items or not isinstance(items, list):
             raise RuntimeError(f"Unexpected image generation response from X-APIKEY: {list(resp.keys())}")
 
+        api_host = (urllib.parse.urlparse(base_url).hostname or "").strip().lower().rstrip(".")
+        extra_hosts = frozenset({api_host}) if api_host else frozenset()
+
         raw_buffers: list[bytes] = []
         for item in items:
             if not isinstance(item, dict):
@@ -631,7 +864,13 @@ class XApiKeyImage4K:
                     clean_b64 = clean_b64.split(",", 1)[1]
                 raw_buffers.append(base64.b64decode(clean_b64))
             elif isinstance(item.get("url"), str) and item["url"].strip():
-                raw_buffers.append(_http_get_bytes(item["url"].strip(), timeout=90.0))
+                raw_buffers.append(
+                    _http_get_bytes(
+                        item["url"].strip(),
+                        timeout=90.0,
+                        extra_allowed_hosts=extra_hosts,
+                    )
+                )
 
         image_batch = decode_images_to_comfy_batch(raw_buffers)
         return (image_batch,)

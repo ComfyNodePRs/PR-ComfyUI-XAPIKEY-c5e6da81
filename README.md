@@ -59,7 +59,7 @@ export XAPIKEY_API_KEY="your-api-key-here"
 $env:XAPIKEY_API_KEY="your-api-key-here"
 ```
 
-*(Alternatively, paste your key into the optional `api_key` field on individual nodes.)*
+*(Alternatively, paste your key into the optional `api_key` field on individual nodes. If you point `api_base` to a self-hosted proxy, list its hostname in `settings.json` on disk via `{"allowed_api_hosts": ["your-proxy.example"], "allowed_image_hosts": ["cdn.example"]}` and pass an explicit `api_key` on the node — `XAPIKEY_API_KEY` from the environment is only sent to official X-APIKEY hosts.)*
 
 ---
 
