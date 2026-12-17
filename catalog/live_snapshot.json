@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T15:25:23Z",
+  "synced_at": "2026-12-17T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1110,39 +1110,40 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 755,
+    "total_skus": 761,
     "categories": {
-      "other": 315,
+      "other": 313,
       "gmail_hotmail": 105,
-      "tiktok": 59,
-      "chatgpt_openai": 39,
+      "tiktok": 58,
+      "chatgpt_openai": 43,
       "vpn": 28,
       "social": 21,
-      "eleven_suno": 16,
+      "eleven_suno": 18,
       "capcut": 15,
-      "adobe": 14,
+      "minimax": 15,
+      "adobe": 13,
       "ai_video_image": 12,
       "telegram": 11,
       "zoom": 11,
-      "minimax": 10,
       "office_cloud": 10,
-      "veo_gemini": 10,
       "meitu": 9,
       "streaming": 8,
+      "veo_gemini": 8,
       "grok": 7,
       "learning": 7,
       "ai_chat": 6,
+      "kling": 6,
       "netflix": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "gpm": 5,
-      "kling": 5,
-      "higgsfield": 3,
       "duolingo": 2,
       "figma": 2,
+      "higgsfield": 2,
       "vieon": 2,
       "autodesk": 1,
       "notion": 1,
+      "openart_dreamina": 1,
       "picsart": 1,
       "runway": 1,
       "wink": 1,
@@ -1200,13 +1201,13 @@
         "in_stock": true
       },
       {
-        "id": "0d16f63cabd32576",
-        "name": "⚡Slot Chatgpt Business Gia Hạn Được 1 tháng Bảo hành Full",
-        "description": "🔥⚠ QUY ĐỊNH ĐỔI TÀI KHOẢN & HOÀN TIỀN ⚠🔥\n\nNhằm đảm bảo Workspace/Team hoạt động ổn định, Shop sẽ hạn chế việc thêm – xóa – thay đổi tài khoản liên tục. Seller vui lòng xác nhận chính xác email ChatGPT của khách trước khi mua.\n\n🫙 Đổi email & hoàn tiền — trong vòng 2 giờ tính từ thời điểm mua thành công.\n\n👉 Nhập nhầm email: hỗ trợ đổi sang đúng email.\n👉 Khách không chuyển tiền, không muốn sử dụng gói hoặc giao dịch không thành công: báo Shop để kích tài khoản và hoàn tiền về ví.\n👉 Nếu Shop đang offline, Seller chỉ cần báo lại trường hợp cần xử lý và mua đơn mới để giao khách ngay, không cần chờ. Khi online, Shop sẽ kiểm tra và hoàn tiền đơn cũ nếu đủ điều kiện.\n\n❌ Không hỗ trợ đổi tài khoản vì lý do chủ quan hoặc nhằm tiếp tục sử dụng giới hạn tính năng.\n\nKhông chấp nhận trường hợp khách đã sử dụng các tính năng nâng cao đến giới hạn rồi yêu cầu chuyển sang tài khoản khác thay vì chờ giới hạn được thiết lập lại. Shop có quyền từ chối nếu xác định yêu cầu đổi nhằm né giới hạn sử dụng, kể cả khi khách đưa ra lý do khác.\n\nNếu tài khoản ChatGPT/Gmail bị vô hiệu hóa hoặc phát sinh lỗi thực tế, vui lòng gửi thông tin/ảnh lỗi để Shop kiểm tra và xử lý theo chính sách bảo hành.\n\nBảo hành đầy đủ ≠ đổi tài khoản tùy ý. Việc hạn chế này nhằm tránh lạm dụng chính sách, giảm các thao tác thành viên bất thường và giúp Workspace hoạt động ổn định lâu dài cho tất cả Seller.\n\n👉 Hãy xác nhận chính xác email ChatGPT khách muốn sử dụng trước khi mua hàng.",
+        "id": "03b7c438ee762c3f",
+        "name": "CHATGPT PLUS GGPAY 1 THÁNG BẢO HÀNH 24H",
+        "description": "- Định dạng: Email| Pass | 2fa\n- Lấy OTP tại 2fa.live\n- Tài khoản đã được đổi 2fa và bảo quản đầy đủ trước khi gửi\n- Không bảo hành với trường hợp đã đổi 2fa hay đnhap cần mã OTP gửi về Email\n- VUI LÒNG ĐỌC KĨ MÔ TẢ",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 20.76923,
-        "price_credit": 20.76923,
+        "price_vnd": 6,
+        "price_credit": 6,
         "in_stock": true
       },
       {
@@ -1280,13 +1281,13 @@
         "in_stock": true
       },
       {
-        "id": "1d236961c4afce5a",
-        "name": "HIGGSFIELD GENJUTSU 1 THÁNG BẢO HÀNH 24H",
-        "description": "💎 Mô tả:\n🎬 HIGGSFIELD – GENJUTSU\n\n✅ Gói Free Tạo 1 video bằng Motion,Swap Genjutsu\n🎥 Chất lượng:  480p or 720p| 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Higgsfield | MK Higgsfield | Liên kết OTP\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
+        "id": "842aadd882b67d49",
+        "name": "HIGGSFIELD MAX 3K CREDITS 1 THÁNG BẢO HÀNH 5 NGÀY - Mặc định",
+        "description": "",
         "category": "higgsfield",
-        "category_name": "",
-        "price_vnd": 0.923077,
-        "price_credit": 0.923077,
+        "category_name": "🚀 Higgsfield",
+        "price_vnd": 153.7692,
+        "price_credit": 153.7692,
         "in_stock": true
       },
       {
@@ -1306,71 +1307,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.7121,
-      "total_tokens": 3288630992
+      "share": 0.6689,
+      "total_tokens": 3286446241
     },
     {
       "rank": 2,
-      "model_name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "share": 0.0783,
-      "total_tokens": 361670168
+      "model_name": "deepseek-v4.1-flash-1217",
+      "vendor": "DeepSeek",
+      "share": 0.1184,
+      "total_tokens": 581696382
     },
     {
       "rank": 3,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.076,
-      "total_tokens": 351185237
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "share": 0.0761,
+      "total_tokens": 374148535
     },
     {
       "rank": 4,
-      "model_name": "deepseek-v4.1-flash-1217",
+      "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0626,
-      "total_tokens": 289043527
+      "share": 0.0723,
+      "total_tokens": 354989978
     },
     {
       "rank": 5,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0476,
-      "total_tokens": 219828182
+      "share": 0.0426,
+      "total_tokens": 209514447
     },
     {
       "rank": 6,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0093,
+      "share": 0.0088,
       "total_tokens": 43008258
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0043,
+      "share": 0.004,
       "total_tokens": 19680554
     },
     {
       "rank": 8,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.004,
+      "share": 0.0038,
       "total_tokens": 18454743
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0022,
-      "total_tokens": 10354305
+      "share": 0.0021,
+      "total_tokens": 10254930
     },
     {
       "rank": 10,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0018,
-      "total_tokens": 8415249
+      "share": 0.0017,
+      "total_tokens": 8328944
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
