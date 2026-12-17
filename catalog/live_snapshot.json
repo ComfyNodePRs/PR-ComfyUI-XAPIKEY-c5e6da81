@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T13:40:20Z",
+  "synced_at": "2026-12-17T15:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1110,30 +1110,30 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 744,
+    "total_skus": 755,
     "categories": {
-      "other": 310,
-      "gmail_hotmail": 104,
+      "other": 315,
+      "gmail_hotmail": 105,
       "tiktok": 59,
-      "chatgpt_openai": 40,
-      "vpn": 27,
+      "chatgpt_openai": 39,
+      "vpn": 28,
       "social": 21,
-      "eleven_suno": 18,
-      "capcut": 16,
+      "eleven_suno": 16,
+      "capcut": 15,
       "adobe": 14,
-      "ai_video_image": 11,
+      "ai_video_image": 12,
       "telegram": 11,
+      "zoom": 11,
+      "minimax": 10,
+      "office_cloud": 10,
       "veo_gemini": 10,
-      "zoom": 10,
-      "office_cloud": 9,
-      "meitu": 8,
-      "minimax": 8,
+      "meitu": 9,
       "streaming": 8,
+      "grok": 7,
       "learning": 7,
-      "grok": 6,
+      "ai_chat": 6,
       "netflix": 6,
       "workflow_comfyui": 6,
-      "ai_chat": 5,
       "design_tools": 5,
       "gpm": 5,
       "kling": 5,
@@ -1160,13 +1160,13 @@
         "in_stock": true
       },
       {
-        "id": "0bc47cc640aecd45",
-        "name": "Replit Core 12m FW",
-        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
+        "id": "0551db2e3ca03ac1",
+        "name": "LOVABLE PRO REDEEM 1 NĂM",
+        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
         "category": "ai_chat",
-        "category_name": "",
-        "price_vnd": 34.3735,
-        "price_credit": 34.3735,
+        "category_name": "💡 AI Chat",
+        "price_vnd": 73.187692,
+        "price_credit": 73.187692,
         "in_stock": true
       },
       {
@@ -1306,50 +1306,50 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.7252,
-      "total_tokens": 3313137296
+      "share": 0.7121,
+      "total_tokens": 3288630992
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0808,
-      "total_tokens": 369314590
+      "share": 0.0783,
+      "total_tokens": 361670168
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0753,
-      "total_tokens": 343928510
+      "share": 0.076,
+      "total_tokens": 351185237
     },
     {
       "rank": 4,
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "share": 0.0483,
-      "total_tokens": 220652211
+      "model_name": "deepseek-v4.1-flash-1217",
+      "vendor": "DeepSeek",
+      "share": 0.0626,
+      "total_tokens": 289043527
     },
     {
       "rank": 5,
-      "model_name": "deepseek-v4.1-flash-1217",
-      "vendor": "DeepSeek",
-      "share": 0.046,
-      "total_tokens": 209995118
+      "model_name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "share": 0.0476,
+      "total_tokens": 219828182
     },
     {
       "rank": 6,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0094,
-      "total_tokens": 43008644
+      "share": 0.0093,
+      "total_tokens": 43008258
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0051,
-      "total_tokens": 23361102
+      "share": 0.0043,
+      "total_tokens": 19680554
     },
     {
       "rank": 8,
@@ -1362,8 +1362,8 @@
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0023,
-      "total_tokens": 10370183
+      "share": 0.0022,
+      "total_tokens": 10354305
     },
     {
       "rank": 10,
@@ -1375,125 +1375,8 @@
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "f-2-dev-1080p",
-      "flux.1-kontext-1080p",
-      "grok-video-3-720p",
-      "hailuo-2.3-1080p",
-      "jimeng-4.6-4k",
-      "kling-o1-1080p",
-      "nano-banana-2-4k",
-      "nano-banana-pro-4k",
-      "pixverse-v6-1080p",
-      "qwen-image-3.0-pro-2k",
-      "rh-image-g2-4k",
-      "seedance-2.0-fast-1080p",
-      "seedream-v5-pro-2k",
-      "z-image-turbo-1080p"
-    ],
-    "removed_models": [
-      "flux.2-2k",
-      "ideogram-4.6-4k",
-      "minimax-h3-image-4k",
-      "qwen-image-2.1-2k"
-    ],
-    "price_changes": [
-      {
-        "id": "deepseek-v4-pro",
-        "field": "input_vnd_per_million",
-        "old": 13728,
-        "new": 3432
-      },
-      {
-        "id": "deepseek-v4-pro-0813",
-        "field": "input_vnd_per_million",
-        "old": 13728,
-        "new": 3432
-      },
-      {
-        "id": "deepseek-v4.1-flash-uncensored",
-        "field": "input_vnd_per_million",
-        "old": 11440,
-        "new": 1144
-      },
-      {
-        "id": "glm-5.3-flash",
-        "field": "input_vnd_per_million",
-        "old": 1560,
-        "new": 390
-      },
-      {
-        "id": "hailuo-h3-2k",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 421
-      },
-      {
-        "id": "hailuo-h3-2k",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 0
-      },
-      {
-        "id": "hailuo-h3-2k",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 0
-      },
-      {
-        "id": "hailuo-h3-2k",
-        "field": "per_request_vnd",
-        "old": 2106,
-        "new": null
-      },
-      {
-        "id": "hy4-flash",
-        "field": "input_vnd_per_million",
-        "old": 364,
-        "new": 91
-      },
-      {
-        "id": "jev-1.13",
-        "field": "input_vnd_per_million",
-        "old": 1092,
-        "new": 109
-      },
-      {
-        "id": "jev-1.14",
-        "field": "input_vnd_per_million",
-        "old": 1092,
-        "new": 109
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "per_request_vnd",
-        "old": 3380,
-        "new": 4680
-      },
-      {
-        "id": "mimo-v2.6-pro",
-        "field": "input_vnd_per_million",
-        "old": 4524,
-        "new": 1131
-      },
-      {
-        "id": "minimax-m3.1-flash",
-        "field": "input_vnd_per_million",
-        "old": 1560,
-        "new": 390
-      },
-      {
-        "id": "text-embedding-3-large",
-        "field": "input_vnd_per_million",
-        "old": 2600,
-        "new": 260
-      },
-      {
-        "id": "text-embedding-3-small",
-        "field": "input_vnd_per_million",
-        "old": 338,
-        "new": 34
-      }
-    ]
+    "added_models": [],
+    "removed_models": [],
+    "price_changes": []
   }
 }
