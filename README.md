@@ -77,7 +77,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 > Automatically updated every 6 hours by [`.github/workflows/sync-live-catalog.yml`](.github/workflows/sync-live-catalog.yml) directly from `https://x-apikey.com` JSON endpoints.
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-16T21:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-17T03:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -119,16 +119,16 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 | `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0078 | 203 |
 | `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 109 |
 | `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0082 | 213 |
+| `hailuo-h3-2k` | Unknown | Standard | $0.0810 | 2,106 |
 | `ideogram-4.6-4k` | xAI | Yes | $0.0250 | 650 |
-| `kling-v3.0-pro` | Tencent | Standard | $0.1846 | 4,800 |
-| `ltx-2.5` | Meta | Standard | $0.1040 | 2,704 |
-| `magi-2` | Google | Standard | $0.1300 | 3,380 |
+| `kling-v3.0-pro-1080p` | Unknown | Standard | $0.1846 | 4,800 |
+| `ltx-2.3-1080p` | Unknown | Standard | $0.1040 | 2,704 |
+| `magi-2-1080p` | Unknown | Standard | $0.1300 | 3,380 |
 | `minimax-h3-image-4k` | MiniMax | Yes | $0.0200 | 520 |
-| `minimax-h3-video-1080p` | MiniMax | Standard | $0.0810 | 2,106 |
 | `qwen-image-2.1-2k` | Alibaba | Standard | $0.0150 | 390 |
-| `video-magi-2-hd` | Google | Standard | $0.0923 | 2,400 |
-| `video-magi-2-ultra-i2v` | Google | Standard | $0.1154 | 3,000 |
-| `wan-2.2-14b-1080p` | Alibaba | Standard | $0.0900 | 2,340 |
+| `video-magi-2-1080p` | Unknown | Standard | $0.0923 | 2,400 |
+| `video-magi-2-ultra-i2v-1080p` | Unknown | Standard | $0.1154 | 3,000 |
+| `wan-2.2-1080p` | Unknown | Standard | $0.0900 | 2,340 |
 | `xmusic-plus` | OpenAI | Standard | $0.0003 | 8 |
 | `xmusic-pro` | OpenAI | Standard | $0.0013 | 33 |
 
@@ -137,7 +137,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 - **Total Active Models:** `41` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `755` active SKUs across `35` categories
+- **Digital Storefront:** `753` active SKUs across `35` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

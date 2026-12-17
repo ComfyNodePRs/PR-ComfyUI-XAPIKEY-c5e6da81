@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T21:25:23Z",
+  "synced_at": "2026-12-17T03:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -144,12 +144,9 @@
       "category": "image",
       "vendor": "Meta",
       "supported_endpoint_types": [
-        "image-generation"
+        "openai"
       ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
+      "supported_endpoints": [],
       "context_length": null,
       "quota_type": 1,
       "is_4k": false,
@@ -417,6 +414,23 @@
       "cache_read_usd_per_million": 0.04
     },
     {
+      "id": "hailuo-h3-2k",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": null,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 2106,
+      "per_request_usd": 0.081
+    },
+    {
       "id": "hy4-flash",
       "category": "chat",
       "vendor": "Tencent",
@@ -445,12 +459,9 @@
       "category": "image",
       "vendor": "xAI",
       "supported_endpoint_types": [
-        "image-generation"
+        "openai"
       ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
+      "supported_endpoints": [],
       "context_length": null,
       "quota_type": 1,
       "is_4k": true,
@@ -498,9 +509,9 @@
       "cache_read_usd_per_million": 0.0
     },
     {
-      "id": "kling-v3.0-pro",
+      "id": "kling-v3.0-pro-1080p",
       "category": "chat",
-      "vendor": "Tencent",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -515,9 +526,9 @@
       "per_request_usd": 0.1846
     },
     {
-      "id": "ltx-2.5",
+      "id": "ltx-2.3-1080p",
       "category": "chat",
-      "vendor": "Meta",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -532,9 +543,9 @@
       "per_request_usd": 0.104
     },
     {
-      "id": "magi-2",
+      "id": "magi-2-1080p",
       "category": "chat",
-      "vendor": "Google",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -575,34 +586,14 @@
       "category": "image",
       "vendor": "MiniMax",
       "supported_endpoint_types": [
-        "image-generation"
+        "openai"
       ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
+      "supported_endpoints": [],
       "context_length": null,
       "quota_type": 1,
       "is_4k": true,
       "per_request_vnd": 520,
       "per_request_usd": 0.02
-    },
-    {
-      "id": "minimax-h3-video-1080p",
-      "category": "chat",
-      "vendor": "MiniMax",
-      "supported_endpoint_types": [
-        "video-generation"
-      ],
-      "supported_endpoints": [
-        "/v1/videos",
-        "/v1/videos/generations"
-      ],
-      "context_length": null,
-      "quota_type": 1,
-      "is_4k": false,
-      "per_request_vnd": 2106,
-      "per_request_usd": 0.081
     },
     {
       "id": "minimax-m3.1-flash",
@@ -633,12 +624,9 @@
       "category": "image",
       "vendor": "Alibaba",
       "supported_endpoint_types": [
-        "image-generation"
+        "openai"
       ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
+      "supported_endpoints": [],
       "context_length": null,
       "quota_type": 1,
       "is_4k": false,
@@ -686,9 +674,9 @@
       "cache_read_usd_per_million": 0.0
     },
     {
-      "id": "video-magi-2-hd",
+      "id": "video-magi-2-1080p",
       "category": "chat",
-      "vendor": "Google",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -703,9 +691,9 @@
       "per_request_usd": 0.0923
     },
     {
-      "id": "video-magi-2-ultra-i2v",
+      "id": "video-magi-2-ultra-i2v-1080p",
       "category": "chat",
-      "vendor": "Google",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -720,9 +708,9 @@
       "per_request_usd": 0.1154
     },
     {
-      "id": "wan-2.2-14b-1080p",
+      "id": "wan-2.2-1080p",
       "category": "chat",
-      "vendor": "Alibaba",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -865,16 +853,16 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-6.3-astra",
+      "hailuo-h3-2k",
       "hy4-flash",
-      "kling-v3.0-pro",
-      "ltx-2.5",
-      "magi-2",
+      "kling-v3.0-pro-1080p",
+      "ltx-2.3-1080p",
+      "magi-2-1080p",
       "mimo-v2.6-pro",
-      "minimax-h3-video-1080p",
       "minimax-m3.1-flash",
-      "video-magi-2-hd",
-      "video-magi-2-ultra-i2v",
-      "wan-2.2-14b-1080p",
+      "video-magi-2-1080p",
+      "video-magi-2-ultra-i2v-1080p",
+      "wan-2.2-1080p",
       "xmusic-plus",
       "xmusic-pro",
       "xvoice-plus",
@@ -931,24 +919,24 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 755,
+    "total_skus": 753,
     "categories": {
       "other": 313,
       "gmail_hotmail": 102,
       "tiktok": 58,
-      "chatgpt_openai": 41,
+      "chatgpt_openai": 38,
       "vpn": 30,
       "social": 21,
+      "capcut": 16,
       "eleven_suno": 16,
-      "capcut": 15,
       "adobe": 14,
-      "veo_gemini": 14,
+      "veo_gemini": 13,
       "ai_video_image": 12,
       "telegram": 11,
       "zoom": 11,
+      "meitu": 10,
       "minimax": 10,
       "office_cloud": 10,
-      "meitu": 9,
       "learning": 7,
       "streaming": 7,
       "ai_chat": 6,
@@ -1127,102 +1115,93 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "Unknown",
-      "share": 0.7357,
-      "total_tokens": 3319475415
+      "share": 0.7295,
+      "total_tokens": 3352444178
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "Unknown",
-      "share": 0.0812,
-      "total_tokens": 366499060
+      "share": 0.0809,
+      "total_tokens": 371837616
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "Unknown",
-      "share": 0.0747,
-      "total_tokens": 337135444
+      "share": 0.0734,
+      "total_tokens": 337361697
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "Unknown",
-      "share": 0.0605,
-      "total_tokens": 273188235
+      "share": 0.0586,
+      "total_tokens": 269370457
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Unknown",
-      "share": 0.0217,
-      "total_tokens": 98131099
+      "share": 0.021,
+      "total_tokens": 96631108
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "DeepSeek",
-      "share": 0.0081,
-      "total_tokens": 36765803
+      "share": 0.0193,
+      "total_tokens": 88589860
     },
     {
       "rank": 7,
       "model_name": "gpt-6-astra",
       "vendor": "Unknown",
-      "share": 0.0063,
-      "total_tokens": 28399134
+      "share": 0.0059,
+      "total_tokens": 26996838
     },
     {
       "rank": 8,
       "model_name": "gpt-6.2-astra",
       "vendor": "Unknown",
-      "share": 0.0056,
-      "total_tokens": 25284147
+      "share": 0.0055,
+      "total_tokens": 25265795
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "Unknown",
-      "share": 0.0023,
-      "total_tokens": 10438304
+      "share": 0.0022,
+      "total_tokens": 10294896
     },
     {
       "rank": 10,
       "model_name": "gpt-6.3-astra",
       "vendor": "Unknown",
       "share": 0.002,
-      "total_tokens": 9053844
+      "total_tokens": 9053918
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [],
-    "removed_models": [],
-    "price_changes": [
-      {
-        "id": "xvoice-plus",
-        "field": "input_vnd_per_million",
-        "old": 1200000,
-        "new": 600000
-      },
-      {
-        "id": "xvoice-pro",
-        "field": "input_vnd_per_million",
-        "old": 50400000,
-        "new": 25200000
-      },
-      {
-        "id": "xvoice-pro-flash",
-        "field": "input_vnd_per_million",
-        "old": 25600000,
-        "new": 12800000
-      },
-      {
-        "id": "xvoice-standard",
-        "field": "input_vnd_per_million",
-        "old": 240000,
-        "new": 120000
-      }
-    ]
+    "added_models": [
+      "hailuo-h3-2k",
+      "kling-v3.0-pro-1080p",
+      "ltx-2.3-1080p",
+      "magi-2-1080p",
+      "video-magi-2-1080p",
+      "video-magi-2-ultra-i2v-1080p",
+      "wan-2.2-1080p"
+    ],
+    "removed_models": [
+      "kling-v3.0-pro",
+      "ltx-2.5",
+      "magi-2",
+      "minimax-h3-video-1080p",
+      "video-magi-2-hd",
+      "video-magi-2-ultra-i2v",
+      "wan-2.2-14b-1080p"
+    ],
+    "price_changes": []
   }
 }
