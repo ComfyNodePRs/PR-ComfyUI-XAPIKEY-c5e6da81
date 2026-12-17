@@ -77,7 +77,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 > Automatically updated every 6 hours by [`.github/workflows/sync-live-catalog.yml`](.github/workflows/sync-live-catalog.yml) directly from `https://x-apikey.com` JSON endpoints.
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-17T03:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-17T13:40:20Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -85,12 +85,12 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 
 | Model ID | Category | Vendor | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `deepseek-v4-pro` | chat | DeepSeek | 1,048,576 | $0.5280 | $1.5840 | $0.0176 | 13,728 | 41,184 |
-| `deepseek-v4-pro-0813` | chat | DeepSeek | 1,048,576 | $0.5280 | $1.5840 | $0.0176 | 13,728 | 41,184 |
+| `deepseek-v4-pro` | chat | DeepSeek | 1,048,576 | $0.1320 | $1.5840 | $0.0176 | 3,432 | 41,184 |
+| `deepseek-v4-pro-0813` | chat | DeepSeek | 1,048,576 | $0.1320 | $1.5840 | $0.0176 | 3,432 | 41,184 |
 | `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
 | `deepseek-v4.1-flash-1217` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
-| `deepseek-v4.1-flash-uncensored` | chat | DeepSeek | 1,048,576 | $0.4400 | $1.3200 | $0.0140 | 11,440 | 34,320 |
-| `glm-5.3-flash` | chat | Zhipu | 1,048,576 | $0.0600 | $0.2000 | $0.0120 | 1,560 | 5,200 |
+| `deepseek-v4.1-flash-uncensored` | chat | DeepSeek | 1,048,576 | $0.0440 | $1.3200 | $0.0140 | 1,144 | 34,320 |
+| `glm-5.3-flash` | chat | Zhipu | 1,048,576 | $0.0150 | $0.2000 | $0.0120 | 390 | 5,200 |
 | `gpt-6-astra` | chat | OpenAI | 1,048,576 | $1.0000 | $5.0000 | $0.1000 | 26,000 | 130,000 |
 | `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0100 | $0.0500 | $0.0010 | 260 | 1,300 |
 | `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.2000 | $1.0000 | $0.0100 | 5,200 | 26,000 |
@@ -98,13 +98,14 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 | `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.8000 | $4.0000 | $0.0400 | 20,800 | 104,000 |
 | `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.2000 | $1.0000 | $0.0100 | 5,200 | 26,000 |
 | `gpt-6.3-astra` | chat | OpenAI | 1,048,576 | $0.8000 | $4.0000 | $0.0400 | 20,800 | 104,000 |
-| `hy4-flash` | chat | Tencent | 1,048,576 | $0.0140 | $0.0562 | $0.0006 | 364 | 1,461 |
-| `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
-| `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
-| `mimo-v2.6-pro` | chat | Xiaomi | 1,048,576 | $0.1740 | $0.3480 | $0.0014 | 4,524 | 9,048 |
-| `minimax-m3.1-flash` | chat | MiniMax | 1,048,576 | $0.0600 | $0.2400 | $0.0060 | 1,560 | 6,240 |
-| `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
-| `text-embedding-3-small` | embedding | OpenAI | 8,192 | $0.0130 | $0.0000 | $0.0000 | 338 | 0 |
+| `hailuo-h3-2k` | chat | Unknown | - | $0.0162 | $0.0000 | $0.0000 | 421 | 0 |
+| `hy4-flash` | chat | Tencent | 1,048,576 | $0.0035 | $0.0562 | $0.0006 | 91 | 1,461 |
+| `jev-1.13` | decision | Jev | 64,000 | $0.0042 | $0.0000 | $0.0000 | 109 | 0 |
+| `jev-1.14` | decision | Jev | 64,000 | $0.0042 | $0.0000 | $0.0000 | 109 | 0 |
+| `mimo-v2.6-pro` | chat | Xiaomi | 1,048,576 | $0.0435 | $0.3480 | $0.0014 | 1,131 | 9,048 |
+| `minimax-m3.1-flash` | chat | MiniMax | 1,048,576 | $0.0150 | $0.2400 | $0.0060 | 390 | 6,240 |
+| `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.0100 | $0.0000 | $0.0000 | 260 | 0 |
+| `text-embedding-3-small` | embedding | OpenAI | 8,192 | $0.0013 | $0.0000 | $0.0000 | 34 | 0 |
 | `xvoice-plus` | chat | OpenAI | - | $23.0769 | $0.0000 | $0.0000 | 600,000 | 0 |
 | `xvoice-pro` | chat | OpenAI | - | $969.2308 | $0.0000 | $0.0000 | 25,200,000 | 0 |
 | `xvoice-pro-flash` | chat | OpenAI | - | $492.3077 | $0.0000 | $0.0000 | 12,800,000 | 0 |
@@ -114,30 +115,39 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 
 | Model ID | Vendor | 4K | Price ($/req) | Price (VND/req) |
 | :--- | :--- | :---: | ---: | ---: |
-| `flux.2-2k` | Meta | Standard | $0.0200 | 520 |
+| `f-2-dev-1080p` | OpenAI | Standard | $0.0200 | 520 |
+| `flux.1-kontext-1080p` | Unknown | Standard | $0.0200 | 520 |
 | `gpt-2.6-flare` | OpenAI | Standard | $0.0038 | 99 |
 | `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0078 | 203 |
 | `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 109 |
 | `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0082 | 213 |
-| `hailuo-h3-2k` | Unknown | Standard | $0.0810 | 2,106 |
-| `ideogram-4.6-4k` | xAI | Yes | $0.0250 | 650 |
+| `grok-video-3-720p` | Unknown | Standard | $0.0500 | 1,300 |
+| `hailuo-2.3-1080p` | Unknown | Standard | $0.0810 | 2,106 |
+| `jimeng-4.6-4k` | OpenAI | Yes | $0.0250 | 650 |
+| `kling-o1-1080p` | Unknown | Standard | $0.0700 | 1,820 |
 | `kling-v3.0-pro-1080p` | Unknown | Standard | $0.1846 | 4,800 |
 | `ltx-2.3-1080p` | Unknown | Standard | $0.1040 | 2,704 |
-| `magi-2-1080p` | Unknown | Standard | $0.1300 | 3,380 |
-| `minimax-h3-image-4k` | MiniMax | Yes | $0.0200 | 520 |
-| `qwen-image-2.1-2k` | Alibaba | Standard | $0.0150 | 390 |
+| `magi-2-1080p` | Unknown | Standard | $0.1800 | 4,680 |
+| `nano-banana-2-4k` | Unknown | Yes | $0.0150 | 390 |
+| `nano-banana-pro-4k` | Unknown | Yes | $0.0200 | 520 |
+| `pixverse-v6-1080p` | Unknown | Standard | $0.0500 | 1,300 |
+| `qwen-image-3.0-pro-2k` | OpenAI | Standard | $0.0200 | 520 |
+| `rh-image-g2-4k` | Unknown | Yes | $0.0200 | 520 |
+| `seedance-2.0-fast-1080p` | Unknown | Standard | $0.0600 | 1,560 |
+| `seedream-v5-pro-2k` | OpenAI | Standard | $0.0200 | 520 |
 | `video-magi-2-1080p` | Unknown | Standard | $0.0923 | 2,400 |
 | `video-magi-2-ultra-i2v-1080p` | Unknown | Standard | $0.1154 | 3,000 |
 | `wan-2.2-1080p` | Unknown | Standard | $0.0900 | 2,340 |
 | `xmusic-plus` | OpenAI | Standard | $0.0003 | 8 |
 | `xmusic-pro` | OpenAI | Standard | $0.0013 | 33 |
+| `z-image-turbo-1080p` | Unknown | Standard | $0.0100 | 260 |
 
 ### Unified Multimodal Capabilities
 
-- **Total Active Models:** `41` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
+- **Total Active Models:** `51` (Recommended low-cost chat: `hy4-flash`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `753` active SKUs across `35` categories
+- **Digital Storefront:** `744` active SKUs across `35` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

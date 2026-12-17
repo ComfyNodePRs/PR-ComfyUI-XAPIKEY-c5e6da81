@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T03:25:22Z",
+  "synced_at": "2026-12-17T13:40:20Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -40,10 +40,10 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 13728,
+      "input_vnd_per_million": 3432,
       "output_vnd_per_million": 41184,
       "cache_read_vnd_per_million": 458,
-      "input_usd_per_million": 0.528,
+      "input_usd_per_million": 0.132,
       "output_usd_per_million": 1.584,
       "cache_read_usd_per_million": 0.0176
     },
@@ -62,10 +62,10 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 13728,
+      "input_vnd_per_million": 3432,
       "output_vnd_per_million": 41184,
       "cache_read_vnd_per_million": 458,
-      "input_usd_per_million": 0.528,
+      "input_usd_per_million": 0.132,
       "output_usd_per_million": 1.584,
       "cache_read_usd_per_million": 0.0176
     },
@@ -132,22 +132,42 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 11440,
+      "input_vnd_per_million": 1144,
       "output_vnd_per_million": 34320,
       "cache_read_vnd_per_million": 364,
-      "input_usd_per_million": 0.44,
+      "input_usd_per_million": 0.044,
       "output_usd_per_million": 1.32,
       "cache_read_usd_per_million": 0.014
     },
     {
-      "id": "flux.2-2k",
+      "id": "f-2-dev-1080p",
       "category": "image",
-      "vendor": "Meta",
+      "vendor": "OpenAI",
       "supported_endpoint_types": [
-        "openai"
+        "image-generation"
       ],
-      "supported_endpoints": [],
-      "context_length": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
+    },
+    {
+      "id": "flux.1-kontext-1080p",
+      "category": "image",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 520,
@@ -170,10 +190,10 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1560,
+      "input_vnd_per_million": 390,
       "output_vnd_per_million": 5200,
       "cache_read_vnd_per_million": 312,
-      "input_usd_per_million": 0.06,
+      "input_usd_per_million": 0.015,
       "output_usd_per_million": 0.2,
       "cache_read_usd_per_million": 0.012
     },
@@ -414,7 +434,7 @@
       "cache_read_usd_per_million": 0.04
     },
     {
-      "id": "hailuo-h3-2k",
+      "id": "grok-video-3-720p",
       "category": "chat",
       "vendor": "Unknown",
       "supported_endpoint_types": [
@@ -424,11 +444,44 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
+    },
+    {
+      "id": "hailuo-2.3-1080p",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 2106,
       "per_request_usd": 0.081
+    },
+    {
+      "id": "hailuo-h3-2k",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [],
+      "supported_endpoints": [],
+      "context_length": null,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 421,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0162,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "hy4-flash",
@@ -447,26 +500,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 364,
+      "input_vnd_per_million": 91,
       "output_vnd_per_million": 1461,
       "cache_read_vnd_per_million": 16,
-      "input_usd_per_million": 0.014,
+      "input_usd_per_million": 0.0035,
       "output_usd_per_million": 0.0562,
       "cache_read_usd_per_million": 0.0006
-    },
-    {
-      "id": "ideogram-4.6-4k",
-      "category": "image",
-      "vendor": "xAI",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [],
-      "context_length": null,
-      "quota_type": 1,
-      "is_4k": true,
-      "per_request_vnd": 650,
-      "per_request_usd": 0.025
     },
     {
       "id": "jev-1.13",
@@ -481,10 +520,10 @@
       "context_length": 64000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1092,
+      "input_vnd_per_million": 109,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.042,
+      "input_usd_per_million": 0.0042,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     },
@@ -501,12 +540,46 @@
       "context_length": 64000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1092,
+      "input_vnd_per_million": 109,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.042,
+      "input_usd_per_million": 0.0042,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "jimeng-4.6-4k",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 650,
+      "per_request_usd": 0.025
+    },
+    {
+      "id": "kling-o1-1080p",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1820,
+      "per_request_usd": 0.07
     },
     {
       "id": "kling-v3.0-pro-1080p",
@@ -519,7 +592,7 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 4800,
@@ -536,7 +609,7 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 2704,
@@ -553,11 +626,11 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 3380,
-      "per_request_usd": 0.13
+      "per_request_vnd": 4680,
+      "per_request_usd": 0.18
     },
     {
       "id": "mimo-v2.6-pro",
@@ -574,26 +647,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 4524,
+      "input_vnd_per_million": 1131,
       "output_vnd_per_million": 9048,
       "cache_read_vnd_per_million": 37,
-      "input_usd_per_million": 0.174,
+      "input_usd_per_million": 0.0435,
       "output_usd_per_million": 0.348,
       "cache_read_usd_per_million": 0.0014
-    },
-    {
-      "id": "minimax-h3-image-4k",
-      "category": "image",
-      "vendor": "MiniMax",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [],
-      "context_length": null,
-      "quota_type": 1,
-      "is_4k": true,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
     },
     {
       "id": "minimax-m3.1-flash",
@@ -612,26 +671,131 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1560,
+      "input_vnd_per_million": 390,
       "output_vnd_per_million": 6240,
       "cache_read_vnd_per_million": 156,
-      "input_usd_per_million": 0.06,
+      "input_usd_per_million": 0.015,
       "output_usd_per_million": 0.24,
       "cache_read_usd_per_million": 0.006
     },
     {
-      "id": "qwen-image-2.1-2k",
+      "id": "nano-banana-2-4k",
       "category": "image",
-      "vendor": "Alibaba",
+      "vendor": "Unknown",
       "supported_endpoint_types": [
-        "openai"
+        "image-generation"
       ],
-      "supported_endpoints": [],
-      "context_length": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
       "quota_type": 1,
-      "is_4k": false,
+      "is_4k": true,
       "per_request_vnd": 390,
       "per_request_usd": 0.015
+    },
+    {
+      "id": "nano-banana-pro-4k",
+      "category": "image",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
+    },
+    {
+      "id": "pixverse-v6-1080p",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
+    },
+    {
+      "id": "qwen-image-3.0-pro-2k",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
+    },
+    {
+      "id": "rh-image-g2-4k",
+      "category": "image",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
+    },
+    {
+      "id": "seedance-2.0-fast-1080p",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "video-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 1560,
+      "per_request_usd": 0.06
+    },
+    {
+      "id": "seedream-v5-pro-2k",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
     },
     {
       "id": "text-embedding-3-large",
@@ -646,10 +810,10 @@
       "context_length": 8192,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 2600,
+      "input_vnd_per_million": 260,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.1,
+      "input_usd_per_million": 0.01,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     },
@@ -666,10 +830,10 @@
       "context_length": 8192,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 338,
+      "input_vnd_per_million": 34,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.013,
+      "input_usd_per_million": 0.0013,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     },
@@ -684,7 +848,7 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 2400,
@@ -701,7 +865,7 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 3000,
@@ -718,7 +882,7 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 2340,
@@ -835,10 +999,27 @@
       "input_usd_per_million": 4.6154,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "z-image-turbo-1080p",
+      "category": "image",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 260,
+      "per_request_usd": 0.01
     }
   ],
   "summary": {
-    "total_models": 41,
+    "total_models": 51,
     "chat_models": [
       "deepseek-v4-pro",
       "deepseek-v4-pro-0813",
@@ -853,13 +1034,18 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-6.3-astra",
+      "grok-video-3-720p",
+      "hailuo-2.3-1080p",
       "hailuo-h3-2k",
       "hy4-flash",
+      "kling-o1-1080p",
       "kling-v3.0-pro-1080p",
       "ltx-2.3-1080p",
       "magi-2-1080p",
       "mimo-v2.6-pro",
       "minimax-m3.1-flash",
+      "pixverse-v6-1080p",
+      "seedance-2.0-fast-1080p",
       "video-magi-2-1080p",
       "video-magi-2-ultra-i2v-1080p",
       "wan-2.2-1080p",
@@ -871,14 +1057,19 @@
       "xvoice-standard"
     ],
     "image_models": [
-      "flux.2-2k",
+      "f-2-dev-1080p",
+      "flux.1-kontext-1080p",
       "gpt-2.6-flare",
       "gpt-2.6-flare-4k",
       "gpt-2.6-sunburst",
       "gpt-2.6-sunburst-4k",
-      "ideogram-4.6-4k",
-      "minimax-h3-image-4k",
-      "qwen-image-2.1-2k"
+      "jimeng-4.6-4k",
+      "nano-banana-2-4k",
+      "nano-banana-pro-4k",
+      "qwen-image-3.0-pro-2k",
+      "rh-image-g2-4k",
+      "seedream-v5-pro-2k",
+      "z-image-turbo-1080p"
     ],
     "embedding_models": [
       "text-embedding-3-large",
@@ -888,7 +1079,7 @@
       "jev-1.13",
       "jev-1.14"
     ],
-    "recommended_chat_model": "gpt-6-luna",
+    "recommended_chat_model": "hy4-flash",
     "recommended_image_4k_model": "gpt-2.6-flare-4k"
   },
   "xvoice": {
@@ -919,35 +1110,35 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 753,
+    "total_skus": 744,
     "categories": {
-      "other": 313,
-      "gmail_hotmail": 102,
-      "tiktok": 58,
-      "chatgpt_openai": 38,
-      "vpn": 30,
+      "other": 310,
+      "gmail_hotmail": 104,
+      "tiktok": 59,
+      "chatgpt_openai": 40,
+      "vpn": 27,
       "social": 21,
+      "eleven_suno": 18,
       "capcut": 16,
-      "eleven_suno": 16,
       "adobe": 14,
-      "veo_gemini": 13,
-      "ai_video_image": 12,
+      "ai_video_image": 11,
       "telegram": 11,
-      "zoom": 11,
-      "meitu": 10,
-      "minimax": 10,
-      "office_cloud": 10,
+      "veo_gemini": 10,
+      "zoom": 10,
+      "office_cloud": 9,
+      "meitu": 8,
+      "minimax": 8,
+      "streaming": 8,
       "learning": 7,
-      "streaming": 7,
-      "ai_chat": 6,
-      "kling": 6,
+      "grok": 6,
+      "netflix": 6,
       "workflow_comfyui": 6,
+      "ai_chat": 5,
       "design_tools": 5,
       "gpm": 5,
-      "grok": 5,
-      "netflix": 5,
-      "duolingo": 3,
+      "kling": 5,
       "higgsfield": 3,
+      "duolingo": 2,
       "figma": 2,
       "vieon": 2,
       "autodesk": 1,
@@ -969,23 +1160,23 @@
         "in_stock": true
       },
       {
-        "id": "0551db2e3ca03ac1",
-        "name": "LOVABLE PRO REDEEM 1 NĂM",
-        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
+        "id": "0bc47cc640aecd45",
+        "name": "Replit Core 12m FW",
+        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
         "category": "ai_chat",
-        "category_name": "💡 AI Chat",
-        "price_vnd": 73.187692,
-        "price_credit": 73.187692,
+        "category_name": "",
+        "price_vnd": 34.3735,
+        "price_credit": 34.3735,
         "in_stock": true
       },
       {
-        "id": "036acd4a84ddd7b6",
-        "name": "Heygen PRO 1.000 Credit 30 Ngày (Bảo hành 24H)",
-        "description": "Heygen Pro\n🔥 1000 credit\n📦 Trôi date\n🛡 Bảo hành: 24H\n📦 Tài khoản cấp sẵn",
+        "id": "47252bcd400555ed",
+        "name": "🔥 Heygen - Heygen Pro 1M (W2D)",
+        "description": "⚡ Delivery: Please wait 1-24 hours for order processing\n📝 Description\n⚡ Package Warranty: 2 days\n⚡ Validity Period: 1 month\n**** Note: Requires a genuine account, log in directly via email",
         "category": "ai_video_image",
-        "category_name": "🖼 AI Ảnh / Video",
-        "price_vnd": 24.769231,
-        "price_credit": 24.769231,
+        "category_name": "",
+        "price_vnd": 34.5,
+        "price_credit": 34.5,
         "in_stock": true
       },
       {
@@ -1114,94 +1305,195 @@
     {
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
-      "vendor": "Unknown",
-      "share": 0.7295,
-      "total_tokens": 3352444178
+      "vendor": "DeepSeek",
+      "share": 0.7252,
+      "total_tokens": 3313137296
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
-      "vendor": "Unknown",
-      "share": 0.0809,
-      "total_tokens": 371837616
+      "vendor": "OpenAI",
+      "share": 0.0808,
+      "total_tokens": 369314590
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "Unknown",
-      "share": 0.0734,
-      "total_tokens": 337361697
+      "vendor": "DeepSeek",
+      "share": 0.0753,
+      "total_tokens": 343928510
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
-      "vendor": "Unknown",
-      "share": 0.0586,
-      "total_tokens": 269370457
+      "vendor": "OpenAI",
+      "share": 0.0483,
+      "total_tokens": 220652211
     },
     {
       "rank": 5,
-      "model_name": "glm-5.3-flash",
-      "vendor": "Unknown",
-      "share": 0.021,
-      "total_tokens": 96631108
+      "model_name": "deepseek-v4.1-flash-1217",
+      "vendor": "DeepSeek",
+      "share": 0.046,
+      "total_tokens": 209995118
     },
     {
       "rank": 6,
-      "model_name": "deepseek-v4.1-flash-1217",
-      "vendor": "DeepSeek",
-      "share": 0.0193,
-      "total_tokens": 88589860
+      "model_name": "glm-5.3-flash",
+      "vendor": "Zhipu",
+      "share": 0.0094,
+      "total_tokens": 43008644
     },
     {
       "rank": 7,
-      "model_name": "gpt-6-astra",
-      "vendor": "Unknown",
-      "share": 0.0059,
-      "total_tokens": 26996838
+      "model_name": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "share": 0.0051,
+      "total_tokens": 23361102
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.2-astra",
-      "vendor": "Unknown",
-      "share": 0.0055,
-      "total_tokens": 25265795
+      "model_name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "share": 0.004,
+      "total_tokens": 18454743
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
-      "vendor": "Unknown",
-      "share": 0.0022,
-      "total_tokens": 10294896
+      "vendor": "OpenAI",
+      "share": 0.0023,
+      "total_tokens": 10370183
     },
     {
       "rank": 10,
-      "model_name": "gpt-6.3-astra",
-      "vendor": "Unknown",
-      "share": 0.002,
-      "total_tokens": 9053918
+      "model_name": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "share": 0.0018,
+      "total_tokens": 8415249
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
     "added_models": [
-      "hailuo-h3-2k",
-      "kling-v3.0-pro-1080p",
-      "ltx-2.3-1080p",
-      "magi-2-1080p",
-      "video-magi-2-1080p",
-      "video-magi-2-ultra-i2v-1080p",
-      "wan-2.2-1080p"
+      "f-2-dev-1080p",
+      "flux.1-kontext-1080p",
+      "grok-video-3-720p",
+      "hailuo-2.3-1080p",
+      "jimeng-4.6-4k",
+      "kling-o1-1080p",
+      "nano-banana-2-4k",
+      "nano-banana-pro-4k",
+      "pixverse-v6-1080p",
+      "qwen-image-3.0-pro-2k",
+      "rh-image-g2-4k",
+      "seedance-2.0-fast-1080p",
+      "seedream-v5-pro-2k",
+      "z-image-turbo-1080p"
     ],
     "removed_models": [
-      "kling-v3.0-pro",
-      "ltx-2.5",
-      "magi-2",
-      "minimax-h3-video-1080p",
-      "video-magi-2-hd",
-      "video-magi-2-ultra-i2v",
-      "wan-2.2-14b-1080p"
+      "flux.2-2k",
+      "ideogram-4.6-4k",
+      "minimax-h3-image-4k",
+      "qwen-image-2.1-2k"
     ],
-    "price_changes": []
+    "price_changes": [
+      {
+        "id": "deepseek-v4-pro",
+        "field": "input_vnd_per_million",
+        "old": 13728,
+        "new": 3432
+      },
+      {
+        "id": "deepseek-v4-pro-0813",
+        "field": "input_vnd_per_million",
+        "old": 13728,
+        "new": 3432
+      },
+      {
+        "id": "deepseek-v4.1-flash-uncensored",
+        "field": "input_vnd_per_million",
+        "old": 11440,
+        "new": 1144
+      },
+      {
+        "id": "glm-5.3-flash",
+        "field": "input_vnd_per_million",
+        "old": 1560,
+        "new": 390
+      },
+      {
+        "id": "hailuo-h3-2k",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 421
+      },
+      {
+        "id": "hailuo-h3-2k",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 0
+      },
+      {
+        "id": "hailuo-h3-2k",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 0
+      },
+      {
+        "id": "hailuo-h3-2k",
+        "field": "per_request_vnd",
+        "old": 2106,
+        "new": null
+      },
+      {
+        "id": "hy4-flash",
+        "field": "input_vnd_per_million",
+        "old": 364,
+        "new": 91
+      },
+      {
+        "id": "jev-1.13",
+        "field": "input_vnd_per_million",
+        "old": 1092,
+        "new": 109
+      },
+      {
+        "id": "jev-1.14",
+        "field": "input_vnd_per_million",
+        "old": 1092,
+        "new": 109
+      },
+      {
+        "id": "magi-2-1080p",
+        "field": "per_request_vnd",
+        "old": 3380,
+        "new": 4680
+      },
+      {
+        "id": "mimo-v2.6-pro",
+        "field": "input_vnd_per_million",
+        "old": 4524,
+        "new": 1131
+      },
+      {
+        "id": "minimax-m3.1-flash",
+        "field": "input_vnd_per_million",
+        "old": 1560,
+        "new": 390
+      },
+      {
+        "id": "text-embedding-3-large",
+        "field": "input_vnd_per_million",
+        "old": 2600,
+        "new": 260
+      },
+      {
+        "id": "text-embedding-3-small",
+        "field": "input_vnd_per_million",
+        "old": 338,
+        "new": 34
+      }
+    ]
   }
 }
