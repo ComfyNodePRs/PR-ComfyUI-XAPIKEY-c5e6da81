@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T05:48:38Z",
+  "synced_at": "2026-12-18T09:25:43Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,19 +1111,19 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 764,
+    "total_skus": 761,
     "categories": {
-      "other": 317,
-      "gmail_hotmail": 107,
+      "other": 315,
+      "gmail_hotmail": 108,
       "tiktok": 57,
-      "chatgpt_openai": 38,
+      "chatgpt_openai": 39,
       "vpn": 28,
       "social": 21,
       "eleven_suno": 18,
       "capcut": 15,
       "minimax": 15,
-      "adobe": 14,
-      "ai_video_image": 12,
+      "adobe": 13,
+      "ai_video_image": 11,
       "telegram": 11,
       "zoom": 11,
       "meitu": 9,
@@ -1140,10 +1140,10 @@
       "netflix": 5,
       "higgsfield": 3,
       "duolingo": 2,
-      "figma": 2,
       "openart_dreamina": 2,
       "vieon": 2,
       "autodesk": 1,
+      "figma": 1,
       "notion": 1,
       "picsart": 1,
       "runway": 1,
@@ -1202,13 +1202,13 @@
         "in_stock": true
       },
       {
-        "id": "03b7c438ee762c3f",
-        "name": "CHATGPT PLUS GGPAY 1 THÁNG BẢO HÀNH 24H",
-        "description": "- Định dạng: Email| Pass | 2fa\n- Lấy OTP tại 2fa.live\n- Tài khoản đã được đổi 2fa và bảo quản đầy đủ trước khi gửi\n- Không bảo hành với trường hợp đã đổi 2fa hay đnhap cần mã OTP gửi về Email\n- VUI LÒNG ĐỌC KĨ MÔ TẢ",
+        "id": "00319fcaa5872427",
+        "name": "SLOT CHAT GPT BUSINESS 1 THÁNG Bảo hành Full",
+        "description": "",
         "category": "chatgpt_openai",
-        "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 6,
-        "price_credit": 6,
+        "category_name": "",
+        "price_vnd": 10.153846,
+        "price_credit": 10.153846,
         "in_stock": true
       },
       {
@@ -1242,13 +1242,13 @@
         "in_stock": true
       },
       {
-        "id": "93ef5ac5f82b3413",
-        "name": "Figma Pro Edu 2yrs",
-        "description": "Figma Pro Education Plan 2 year\nVery stable accounts\nNo warranty\nTEMP MAIL FORMAT: email|pw figma|2fa code\nOUTLOOK FORMAT: email|pw outlook|pw figma\n🔥 The Make feature is now available in Opus 4.7",
+        "id": "da7c3727c5345f8b",
+        "name": "Figma",
+        "description": "",
         "category": "figma",
-        "category_name": "🎨 Figma",
-        "price_vnd": 4.836,
-        "price_credit": 4.836,
+        "category_name": "",
+        "price_vnd": 13.86,
+        "price_credit": 13.86,
         "in_stock": true
       },
       {
@@ -1308,168 +1308,77 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6413,
-      "total_tokens": 3224783238
+      "share": 0.6354,
+      "total_tokens": 3233462243
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1481,
+      "share": 0.1463,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0767,
-      "total_tokens": 385925800
+      "share": 0.08,
+      "total_tokens": 407015735
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0706,
+      "share": 0.0698,
       "total_tokens": 355008087
     },
     {
       "rank": 5,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0391,
-      "total_tokens": 196507994
+      "share": 0.0373,
+      "total_tokens": 189896685
     },
     {
       "rank": 6,
-      "model_name": "glm-5.3-flash",
-      "vendor": "Zhipu",
-      "share": 0.0086,
-      "total_tokens": 43008258
+      "model_name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "share": 0.0088,
+      "total_tokens": 44785545
     },
     {
       "rank": 7,
-      "model_name": "gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "share": 0.007,
-      "total_tokens": 35374944
+      "model_name": "glm-5.3-flash",
+      "vendor": "Zhipu",
+      "share": 0.0085,
+      "total_tokens": 43008258
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.2-astra",
-      "vendor": "OpenAI",
-      "share": 0.0039,
-      "total_tokens": 19680554
+      "model_name": "deepseek-v4.1-flash-1214",
+      "vendor": "DeepSeek",
+      "share": 0.0056,
+      "total_tokens": 28524484
     },
     {
       "rank": 9,
-      "model_name": "gpt-6-luna",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0021,
-      "total_tokens": 10378140
+      "share": 0.0039,
+      "total_tokens": 19671304
     },
     {
       "rank": 10,
-      "model_name": "gpt-6-astra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0017,
-      "total_tokens": 8328944
+      "share": 0.002,
+      "total_tokens": 10409098
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "deepseek-v4.1-flash-1214",
-      "lipsync-studio-1080p"
-    ],
-    "removed_models": [
-      "deepseek-v4.1-flash-1217",
-      "hailuo-h3-2k"
-    ],
-    "price_changes": [
-      {
-        "id": "deepseek-v4-pro",
-        "field": "input_vnd_per_million",
-        "old": 3432,
-        "new": 13728
-      },
-      {
-        "id": "deepseek-v4-pro-0813",
-        "field": "input_vnd_per_million",
-        "old": 3432,
-        "new": 13728
-      },
-      {
-        "id": "deepseek-v4.1-flash-uncensored",
-        "field": "output_vnd_per_million",
-        "old": 34320,
-        "new": 3432
-      },
-      {
-        "id": "deepseek-v4.1-flash-uncensored",
-        "field": "cache_read_vnd_per_million",
-        "old": 364,
-        "new": 36
-      },
-      {
-        "id": "glm-5.3-flash",
-        "field": "input_vnd_per_million",
-        "old": 390,
-        "new": 1560
-      },
-      {
-        "id": "hy4-flash",
-        "field": "input_vnd_per_million",
-        "old": 91,
-        "new": 364
-      },
-      {
-        "id": "jev-1.13",
-        "field": "input_vnd_per_million",
-        "old": 109,
-        "new": 1092
-      },
-      {
-        "id": "jev-1.14",
-        "field": "input_vnd_per_million",
-        "old": 109,
-        "new": 1092
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "per_request_vnd",
-        "old": 4680,
-        "new": 3380
-      },
-      {
-        "id": "mimo-v2.6-pro",
-        "field": "input_vnd_per_million",
-        "old": 1131,
-        "new": 4524
-      },
-      {
-        "id": "minimax-m3.1-flash",
-        "field": "input_vnd_per_million",
-        "old": 390,
-        "new": 1560
-      },
-      {
-        "id": "qwen-image-3.0-pro-2k",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 390
-      },
-      {
-        "id": "text-embedding-3-large",
-        "field": "input_vnd_per_million",
-        "old": 260,
-        "new": 2600
-      },
-      {
-        "id": "text-embedding-3-small",
-        "field": "input_vnd_per_million",
-        "old": 34,
-        "new": 338
-      }
-    ]
+    "added_models": [],
+    "removed_models": [],
+    "price_changes": []
   }
 }
