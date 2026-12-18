@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T15:25:23Z",
+  "synced_at": "2026-12-18T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,40 +1111,40 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 754,
+    "total_skus": 749,
     "categories": {
-      "other": 312,
-      "gmail_hotmail": 107,
+      "other": 309,
+      "gmail_hotmail": 109,
       "tiktok": 57,
       "chatgpt_openai": 39,
-      "vpn": 28,
+      "vpn": 27,
       "social": 21,
-      "eleven_suno": 16,
-      "minimax": 15,
+      "eleven_suno": 17,
+      "minimax": 14,
       "adobe": 13,
-      "capcut": 12,
+      "capcut": 13,
       "ai_video_image": 11,
       "telegram": 11,
       "zoom": 11,
-      "veo_gemini": 10,
       "meitu": 9,
       "office_cloud": 9,
+      "veo_gemini": 9,
       "streaming": 8,
       "grok": 7,
-      "kling": 7,
       "learning": 7,
-      "ai_chat": 6,
+      "kling": 6,
       "netflix": 6,
       "workflow_comfyui": 6,
+      "ai_chat": 5,
       "design_tools": 5,
       "gpm": 5,
       "higgsfield": 3,
       "duolingo": 2,
-      "openart_dreamina": 2,
       "vieon": 2,
       "autodesk": 1,
       "figma": 1,
       "notion": 1,
+      "openart_dreamina": 1,
       "picsart": 1,
       "runway": 1,
       "wink": 1,
@@ -1162,13 +1162,13 @@
         "in_stock": true
       },
       {
-        "id": "0551db2e3ca03ac1",
-        "name": "LOVABLE PRO REDEEM 1 NĂM",
-        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
+        "id": "0bc47cc640aecd45",
+        "name": "Replit Core 12m FW",
+        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
         "category": "ai_chat",
-        "category_name": "💡 AI Chat",
-        "price_vnd": 73.187692,
-        "price_credit": 73.187692,
+        "category_name": "",
+        "price_vnd": 34.3735,
+        "price_credit": 34.3735,
         "in_stock": true
       },
       {
@@ -1232,13 +1232,13 @@
         "in_stock": true
       },
       {
-        "id": "08c21e176e17e139",
-        "name": "SUNO PREMIER 20 DAYS BẢO HÀNH 24H",
-        "description": "- Suno Premier random 7-8-9-10k credit\n- Hàng làm sẵn có thể trôi date vài ngày, quý khách hoan hỷ.\n- Giao full info quý khách vui lòng tự bảo mật acc ngay sau khi nhận hàng, change info liền.\nKhông giải quyết các vấn đề về acc sau đó 2 tiếng từ lúc nhận acc.",
+        "id": "27c972f26d559b08",
+        "name": "SUNO PREMIER 1 THÁNG (Bảo hành 7 NGÀY)",
+        "description": "",
         "category": "eleven_suno",
-        "category_name": "🎵 Eleven / SUNO",
-        "price_vnd": 13.384615,
-        "price_credit": 13.384615,
+        "category_name": "",
+        "price_vnd": 22.115384,
+        "price_credit": 22.115384,
         "in_stock": true
       },
       {
@@ -1252,13 +1252,13 @@
         "in_stock": true
       },
       {
-        "id": "02e3d2866e2748a6",
-        "name": "NG9 - CLONE FACEBOOK NAME Global - IP Global - Tạo thủ công qua SĐT CHANGE - VERY GMAIL - NO2FA - CÓ FILE BACKUP - Mặc định",
-        "description": "",
+        "id": "01172219e04e4032",
+        "name": "Gmail US New có Bảo mật 2FA - Siêu Trâu",
+        "description": "- Mail US\n- Ưu tiên dùng PROXY US LOG",
         "category": "gmail_hotmail",
         "category_name": "😀 Gmail / Hotmail",
-        "price_vnd": 0.2692,
-        "price_credit": 0.2692,
+        "price_vnd": 2.076923,
+        "price_credit": 2.076923,
         "in_stock": true
       },
       {
@@ -1308,71 +1308,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5977,
-      "total_tokens": 3222963627
+      "share": 0.5787,
+      "total_tokens": 3239700997
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1381,
+      "share": 0.133,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1003,
-      "total_tokens": 541029356
+      "share": 0.1299,
+      "total_tokens": 727024197
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0658,
-      "total_tokens": 355062884
+      "share": 0.0637,
+      "total_tokens": 356584373
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0383,
-      "total_tokens": 206648221
+      "share": 0.0379,
+      "total_tokens": 212370646
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.034,
-      "total_tokens": 183268666
+      "share": 0.032,
+      "total_tokens": 179311637
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0102,
+      "share": 0.0098,
       "total_tokens": 54944747
     },
     {
       "rank": 8,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.008,
+      "share": 0.0077,
       "total_tokens": 43008258
     },
     {
       "rank": 9,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0036,
+      "share": 0.0035,
       "total_tokens": 19642447
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.002,
-      "total_tokens": 10713950
+      "share": 0.0019,
+      "total_tokens": 10489491
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
