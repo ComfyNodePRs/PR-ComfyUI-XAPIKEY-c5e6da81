@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T09:25:43Z",
+  "synced_at": "2026-12-18T15:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,33 +1111,33 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 761,
+    "total_skus": 754,
     "categories": {
-      "other": 315,
-      "gmail_hotmail": 108,
+      "other": 312,
+      "gmail_hotmail": 107,
       "tiktok": 57,
       "chatgpt_openai": 39,
       "vpn": 28,
       "social": 21,
-      "eleven_suno": 18,
-      "capcut": 15,
+      "eleven_suno": 16,
       "minimax": 15,
       "adobe": 13,
+      "capcut": 12,
       "ai_video_image": 11,
       "telegram": 11,
       "zoom": 11,
+      "veo_gemini": 10,
       "meitu": 9,
       "office_cloud": 9,
-      "veo_gemini": 9,
       "streaming": 8,
       "grok": 7,
       "kling": 7,
       "learning": 7,
       "ai_chat": 6,
+      "netflix": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "gpm": 5,
-      "netflix": 5,
       "higgsfield": 3,
       "duolingo": 2,
       "openart_dreamina": 2,
@@ -1277,8 +1277,8 @@
         "description": "Pre-provided account\nPackage warranty only, no warranty for other issues\nIn-app iOS instructions, orders need to be placed in advance (within 1 hour - 24 hours, cannot be canceled during the process)",
         "category": "grok",
         "category_name": "😐 Grok",
-        "price_vnd": 49.112,
-        "price_credit": 49.112,
+        "price_vnd": 46.536,
+        "price_credit": 46.536,
         "in_stock": true
       },
       {
@@ -1308,71 +1308,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6354,
-      "total_tokens": 3233462243
+      "share": 0.5977,
+      "total_tokens": 3222963627
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1463,
+      "share": 0.1381,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.08,
-      "total_tokens": 407015735
+      "share": 0.1003,
+      "total_tokens": 541029356
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0698,
-      "total_tokens": 355008087
+      "share": 0.0658,
+      "total_tokens": 355062884
     },
     {
       "rank": 5,
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "share": 0.0373,
-      "total_tokens": 189896685
+      "model_name": "deepseek-v4.1-flash-1214",
+      "vendor": "DeepSeek",
+      "share": 0.0383,
+      "total_tokens": 206648221
     },
     {
       "rank": 6,
-      "model_name": "gpt-6.3-astra",
+      "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0088,
-      "total_tokens": 44785545
+      "share": 0.034,
+      "total_tokens": 183268666
     },
     {
       "rank": 7,
-      "model_name": "glm-5.3-flash",
-      "vendor": "Zhipu",
-      "share": 0.0085,
-      "total_tokens": 43008258
+      "model_name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "share": 0.0102,
+      "total_tokens": 54944747
     },
     {
       "rank": 8,
-      "model_name": "deepseek-v4.1-flash-1214",
-      "vendor": "DeepSeek",
-      "share": 0.0056,
-      "total_tokens": 28524484
+      "model_name": "glm-5.3-flash",
+      "vendor": "Zhipu",
+      "share": 0.008,
+      "total_tokens": 43008258
     },
     {
       "rank": 9,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0039,
-      "total_tokens": 19671304
+      "share": 0.0036,
+      "total_tokens": 19642447
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.002,
-      "total_tokens": 10409098
+      "total_tokens": 10713950
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
