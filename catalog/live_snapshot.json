@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T21:25:22Z",
+  "synced_at": "2026-12-18T03:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1110,36 +1110,36 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 761,
+    "total_skus": 763,
     "categories": {
-      "other": 313,
-      "gmail_hotmail": 105,
+      "other": 315,
+      "gmail_hotmail": 107,
       "tiktok": 58,
-      "chatgpt_openai": 43,
+      "chatgpt_openai": 40,
       "vpn": 28,
       "social": 21,
       "eleven_suno": 18,
       "capcut": 15,
       "minimax": 15,
       "adobe": 13,
-      "ai_video_image": 12,
+      "ai_video_image": 11,
       "telegram": 11,
       "zoom": 11,
       "office_cloud": 10,
       "meitu": 9,
+      "veo_gemini": 9,
       "streaming": 8,
-      "veo_gemini": 8,
       "grok": 7,
+      "kling": 7,
       "learning": 7,
       "ai_chat": 6,
-      "kling": 6,
-      "netflix": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "gpm": 5,
+      "netflix": 5,
+      "higgsfield": 3,
       "duolingo": 2,
       "figma": 2,
-      "higgsfield": 2,
       "vieon": 2,
       "autodesk": 1,
       "notion": 1,
@@ -1281,13 +1281,13 @@
         "in_stock": true
       },
       {
-        "id": "842aadd882b67d49",
-        "name": "HIGGSFIELD MAX 3K CREDITS 1 THÁNG BẢO HÀNH 5 NGÀY - Mặc định",
-        "description": "",
+        "id": "1d236961c4afce5a",
+        "name": "HIGGSFIELD GENJUTSU 1 THÁNG BẢO HÀNH 24H",
+        "description": "💎 Mô tả:\n🎬 HIGGSFIELD – GENJUTSU\n\n✅ Gói Free Tạo 1 video bằng Motion,Swap Genjutsu\n🎥 Chất lượng:  480p or 720p| 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Higgsfield | MK Higgsfield | Liên kết OTP\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
         "category": "higgsfield",
-        "category_name": "🚀 Higgsfield",
-        "price_vnd": 153.7692,
-        "price_credit": 153.7692,
+        "category_name": "",
+        "price_vnd": 0.923077,
+        "price_credit": 0.923077,
         "in_stock": true
       },
       {
@@ -1307,64 +1307,64 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.6689,
-      "total_tokens": 3286446241
+      "share": 0.6477,
+      "total_tokens": 3246591893
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "DeepSeek",
-      "share": 0.1184,
-      "total_tokens": 581696382
+      "share": 0.1455,
+      "total_tokens": 729455883
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0761,
-      "total_tokens": 374148535
+      "share": 0.0716,
+      "total_tokens": 359062921
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0723,
-      "total_tokens": 354989978
+      "share": 0.0708,
+      "total_tokens": 355008087
     },
     {
       "rank": 5,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0426,
-      "total_tokens": 209514447
+      "share": 0.0408,
+      "total_tokens": 204333864
     },
     {
       "rank": 6,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0088,
+      "share": 0.0086,
       "total_tokens": 43008258
     },
     {
       "rank": 7,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.004,
-      "total_tokens": 19680554
+      "share": 0.0064,
+      "total_tokens": 31944518
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.3-astra",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0038,
-      "total_tokens": 18454743
+      "share": 0.0039,
+      "total_tokens": 19680554
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0021,
-      "total_tokens": 10254930
+      "total_tokens": 10281112
     },
     {
       "rank": 10,
