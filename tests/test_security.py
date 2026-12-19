@@ -109,12 +109,12 @@ class SecurityHardeningTests(unittest.TestCase):
                     out = chat.generate_prompt(
                         prompt="hello",
                         model="gpt-6-luna",
-                        api_key="sk-widget-explicit",
+                        api_key="xk-widget-explicit",
                         api_base="https://relay.example.com/v1",
                     )
                     self.assertEqual(out, ("ok",))
                     self.assertEqual(posted_urls, ["https://relay.example.com/v1/chat/completions"])
-                    self.assertEqual(posted_auth, ["Bearer sk-widget-explicit"])
+                    self.assertEqual(posted_auth, ["Bearer xk-widget-explicit"])
 
                     # Official host + empty widget api_key -> uses XAPIKEY_API_KEY env var.
                     out2 = chat.generate_prompt(
