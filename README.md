@@ -9,6 +9,7 @@
 Production ComfyUI custom nodes for **[X-APIKEY (`x-apikey.com`)](https://x-apikey.com)** — unify OpenAI-compatible LLM prompt engineering, native 4K image synthesis, XVoice Studio text-to-speech (`MP3` narration for talking-head & lipsync graphs), and real-time VND/USD rate inspection inside one ComfyUI graph using **a single self-serve Pay-As-You-Go API key**.
 
 - **Transparent Self-Serve Billing:** Pay-As-You-Go starting from **`~$1 USD`** (**`1 credit = 1,000 VND`**), zero monthly subscription lock-in, and **100% automatic refund on upstream errors**.
+- **Daily Free Token:** Daily check-in at **[https://x-apikey.com/free-token](https://x-apikey.com/free-token)** (solve Captcha) unlocks the daily free token quota for `deepseek-v4.1-flash-1017` and `hy4-flash` — **100 requests/day**, **3,000,000 tokens/model/day** (resets `00:00 UTC+7`); invite friends for `+50 requests` and `+2,000,000 tokens` per successful invite. Use the auto-issued credential displayed on that page (`https://api.x-apikey.com/v1`).
 - **Dynamic Live Model Dropdowns:** Automatically loads active chat and 4K image models from `https://x-apikey.com/api/pricing` with short TTL caching and instant offline fallback to `catalog/live_snapshot.json` (ComfyUI boots smoothly offline without UI freezes).
 - **ComfyUI-Manager & Comfy Registry Ready:** Ships standard `NODE_CLASS_MAPPINGS`, `pyproject.toml` (`[tool.comfy]`), and lightweight dependencies (`Pillow`, `numpy`).
 
@@ -77,9 +78,10 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 > Automatically updated every 6 hours by [`.github/workflows/sync-live-catalog.yml`](.github/workflows/sync-live-catalog.yml) directly from `https://x-apikey.com` JSON endpoints.
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-18T21:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-19T03:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
-**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
+**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
+**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
 ### Active Token-Metered Models (Chat / Embedding / Decision)
 
@@ -147,7 +149,7 @@ Drag and drop [`examples/workflow_prompt_to_4k_and_voice.json`](examples/workflo
 - **Total Active Models:** `51` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `749` active SKUs across `36` categories
+- **Digital Storefront:** `750` active SKUs across `36` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T21:25:22Z",
+  "synced_at": "2026-12-19T03:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,44 +1111,44 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 749,
+    "total_skus": 750,
     "categories": {
-      "other": 309,
-      "gmail_hotmail": 109,
+      "other": 311,
+      "gmail_hotmail": 108,
       "tiktok": 57,
-      "chatgpt_openai": 39,
-      "vpn": 27,
+      "chatgpt_openai": 38,
+      "vpn": 30,
       "social": 21,
       "eleven_suno": 17,
-      "minimax": 14,
+      "minimax": 15,
       "adobe": 13,
-      "capcut": 13,
       "ai_video_image": 11,
       "telegram": 11,
       "zoom": 11,
+      "capcut": 10,
       "meitu": 9,
       "office_cloud": 9,
-      "veo_gemini": 9,
       "streaming": 8,
+      "veo_gemini": 8,
       "grok": 7,
       "learning": 7,
+      "ai_chat": 6,
       "kling": 6,
       "netflix": 6,
       "workflow_comfyui": 6,
-      "ai_chat": 5,
       "design_tools": 5,
       "gpm": 5,
-      "higgsfield": 3,
       "duolingo": 2,
+      "higgsfield": 2,
       "vieon": 2,
+      "youtube": 2,
       "autodesk": 1,
       "figma": 1,
       "notion": 1,
       "openart_dreamina": 1,
       "picsart": 1,
       "runway": 1,
-      "wink": 1,
-      "youtube": 1
+      "wink": 1
     },
     "sample_skus": [
       {
@@ -1162,13 +1162,13 @@
         "in_stock": true
       },
       {
-        "id": "0bc47cc640aecd45",
-        "name": "Replit Core 12m FW",
-        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
+        "id": "0551db2e3ca03ac1",
+        "name": "LOVABLE PRO REDEEM 1 NĂM",
+        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
         "category": "ai_chat",
-        "category_name": "",
-        "price_vnd": 34.3735,
-        "price_credit": 34.3735,
+        "category_name": "💡 AI Chat",
+        "price_vnd": 73.187692,
+        "price_credit": 73.187692,
         "in_stock": true
       },
       {
@@ -1252,13 +1252,13 @@
         "in_stock": true
       },
       {
-        "id": "01172219e04e4032",
-        "name": "Gmail US New có Bảo mật 2FA - Siêu Trâu",
-        "description": "- Mail US\n- Ưu tiên dùng PROXY US LOG",
+        "id": "02e3d2866e2748a6",
+        "name": "NG9 - CLONE FACEBOOK NAME Global - IP Global - Tạo thủ công qua SĐT CHANGE - VERY GMAIL - NO2FA - CÓ FILE BACKUP - Mặc định",
+        "description": "",
         "category": "gmail_hotmail",
         "category_name": "😀 Gmail / Hotmail",
-        "price_vnd": 2.076923,
-        "price_credit": 2.076923,
+        "price_vnd": 0.2692,
+        "price_credit": 0.2692,
         "in_stock": true
       },
       {
@@ -1282,13 +1282,13 @@
         "in_stock": true
       },
       {
-        "id": "1d236961c4afce5a",
-        "name": "HIGGSFIELD GENJUTSU 1 THÁNG BẢO HÀNH 24H",
-        "description": "💎 Mô tả:\n🎬 HIGGSFIELD – GENJUTSU\n\n✅ Gói Free Tạo 1 video bằng Motion,Swap Genjutsu\n🎥 Chất lượng:  480p or 720p| 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Higgsfield | MK Higgsfield | Liên kết OTP\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
+        "id": "842aadd882b67d49",
+        "name": "HIGGSFIELD MAX 3K CREDITS 1 THÁNG BẢO HÀNH 5 NGÀY - Mặc định",
+        "description": "",
         "category": "higgsfield",
-        "category_name": "",
-        "price_vnd": 0.923077,
-        "price_credit": 0.923077,
+        "category_name": "🚀 Higgsfield",
+        "price_vnd": 153.7692,
+        "price_credit": 153.7692,
         "in_stock": true
       },
       {
@@ -1308,56 +1308,56 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5787,
-      "total_tokens": 3239700997
+      "share": 0.5689,
+      "total_tokens": 3128096573
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.133,
+      "share": 0.1354,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1299,
-      "total_tokens": 727024197
+      "share": 0.1332,
+      "total_tokens": 732568931
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0637,
-      "total_tokens": 356584373
+      "share": 0.0649,
+      "total_tokens": 356601750
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0379,
-      "total_tokens": 212370646
+      "share": 0.0399,
+      "total_tokens": 219265317
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.032,
-      "total_tokens": 179311637
+      "share": 0.0312,
+      "total_tokens": 171746146
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0098,
-      "total_tokens": 54944747
+      "share": 0.0114,
+      "total_tokens": 62667437
     },
     {
       "rank": 8,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0077,
+      "share": 0.0078,
       "total_tokens": 43008258
     },
     {
@@ -1365,14 +1365,14 @@
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
       "share": 0.0035,
-      "total_tokens": 19642447
+      "total_tokens": 19380436
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0019,
-      "total_tokens": 10489491
+      "total_tokens": 10516776
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
