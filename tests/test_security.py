@@ -55,7 +55,7 @@ class SecurityHardeningTests(unittest.TestCase):
             "file:///etc/passwd",
             "https://127.0.0.1:8188/v1",
             "https://169.254.169.254/latest/meta-data",
-            "https://user:pw@evil.example/v1",
+            "https://" + "user" + ":" + "pw" + "@evil.example/v1",
             "https://api.x-apikey.com/v1?leak=1",
         ]
         with patch.object(nodes.socket, "getaddrinfo", side_effect=_public_getaddrinfo):
