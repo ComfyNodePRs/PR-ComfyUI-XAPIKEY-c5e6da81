@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T03:25:23Z",
+  "synced_at": "2026-12-19T09:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,44 +1111,44 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 750,
+    "total_skus": 747,
     "categories": {
       "other": 311,
-      "gmail_hotmail": 108,
+      "gmail_hotmail": 107,
       "tiktok": 57,
-      "chatgpt_openai": 38,
+      "chatgpt_openai": 37,
       "vpn": 30,
       "social": 21,
-      "eleven_suno": 17,
+      "eleven_suno": 19,
       "minimax": 15,
       "adobe": 13,
       "ai_video_image": 11,
+      "capcut": 11,
       "telegram": 11,
       "zoom": 11,
-      "capcut": 10,
       "meitu": 9,
       "office_cloud": 9,
-      "streaming": 8,
-      "veo_gemini": 8,
       "grok": 7,
       "learning": 7,
+      "veo_gemini": 7,
       "ai_chat": 6,
       "kling": 6,
       "netflix": 6,
+      "streaming": 6,
       "workflow_comfyui": 6,
       "design_tools": 5,
       "gpm": 5,
       "duolingo": 2,
       "higgsfield": 2,
       "vieon": 2,
-      "youtube": 2,
       "autodesk": 1,
       "figma": 1,
       "notion": 1,
       "openart_dreamina": 1,
       "picsart": 1,
       "runway": 1,
-      "wink": 1
+      "wink": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -1172,13 +1172,13 @@
         "in_stock": true
       },
       {
-        "id": "47252bcd400555ed",
-        "name": "🔥 Heygen - Heygen Pro 1M (W2D)",
-        "description": "⚡ Delivery: Please wait 1-24 hours for order processing\n📝 Description\n⚡ Package Warranty: 2 days\n⚡ Validity Period: 1 month\n**** Note: Requires a genuine account, log in directly via email",
+        "id": "36faa4ead926b7a3",
+        "name": "HEYGEN CREATOR 600 CREDITS 1 THÁNG BẢO HÀNH 3DAYS",
+        "description": "Login trực tiếp",
         "category": "ai_video_image",
-        "category_name": "",
-        "price_vnd": 34.5,
-        "price_credit": 34.5,
+        "category_name": "🖼 AI Ảnh / Video",
+        "price_vnd": 16.384615,
+        "price_credit": 16.384615,
         "in_stock": true
       },
       {
@@ -1308,71 +1308,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5689,
-      "total_tokens": 3128096573
+      "share": 0.55,
+      "total_tokens": 2916547259
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1354,
+      "share": 0.1404,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1332,
-      "total_tokens": 732568931
+      "share": 0.1362,
+      "total_tokens": 722046927
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0649,
-      "total_tokens": 356601750
+      "share": 0.0742,
+      "total_tokens": 393605121
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0399,
-      "total_tokens": 219265317
+      "share": 0.0413,
+      "total_tokens": 219268055
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0312,
-      "total_tokens": 171746146
+      "share": 0.031,
+      "total_tokens": 164202363
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0114,
-      "total_tokens": 62667437
+      "share": 0.0123,
+      "total_tokens": 65044952
     },
     {
       "rank": 8,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0078,
+      "share": 0.0081,
       "total_tokens": 43008258
     },
     {
       "rank": 9,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0035,
+      "share": 0.0037,
       "total_tokens": 19380436
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0019,
-      "total_tokens": 10516776
+      "share": 0.0017,
+      "total_tokens": 9211911
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
