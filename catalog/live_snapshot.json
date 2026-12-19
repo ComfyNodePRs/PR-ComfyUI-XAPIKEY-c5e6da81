@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T15:25:22Z",
+  "synced_at": "2026-12-19T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,44 +1111,46 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 754,
+    "total_skus": 961,
     "categories": {
-      "other": 313,
-      "gmail_hotmail": 108,
-      "tiktok": 57,
-      "chatgpt_openai": 38,
-      "vpn": 31,
-      "social": 21,
-      "eleven_suno": 17,
+      "other": 362,
+      "gmail_hotmail": 119,
+      "tiktok": 73,
+      "vpn": 47,
+      "chatgpt_openai": 35,
+      "social": 29,
+      "eleven_suno": 22,
+      "office_cloud": 21,
+      "ai_video_image": 20,
       "minimax": 15,
+      "streaming": 15,
+      "telegram": 14,
       "adobe": 13,
-      "ai_video_image": 12,
-      "capcut": 11,
-      "telegram": 11,
-      "zoom": 11,
-      "meitu": 9,
-      "office_cloud": 9,
-      "streaming": 8,
-      "grok": 7,
-      "learning": 7,
-      "veo_gemini": 7,
-      "ai_chat": 6,
-      "kling": 6,
+      "capcut": 13,
+      "zoom": 13,
+      "discord": 11,
+      "learning": 11,
+      "meitu": 11,
+      "veo_gemini": 11,
+      "ai_chat": 10,
+      "design_tools": 9,
+      "grok": 9,
+      "kling": 9,
+      "duolingo": 7,
+      "autodesk": 6,
       "netflix": 6,
+      "notion": 6,
       "workflow_comfyui": 6,
-      "design_tools": 5,
+      "figma": 5,
       "gpm": 5,
-      "duolingo": 2,
-      "higgsfield": 2,
-      "openart_dreamina": 2,
-      "vieon": 2,
-      "autodesk": 1,
-      "figma": 1,
-      "notion": 1,
-      "picsart": 1,
-      "runway": 1,
-      "wink": 1,
-      "youtube": 1
+      "higgsfield": 5,
+      "openart_dreamina": 5,
+      "kahoot": 4,
+      "vieon": 4,
+      "picsart": 3,
+      "wink": 3,
+      "runway": 2,
+      "youtube": 2
     },
     "sample_skus": [
       {
@@ -1172,23 +1174,23 @@
         "in_stock": true
       },
       {
-        "id": "36faa4ead926b7a3",
-        "name": "HEYGEN CREATOR 600 CREDITS 1 THÁNG BẢO HÀNH 3DAYS",
-        "description": "Login trực tiếp",
+        "id": "2d8e4c016e537e15",
+        "name": "Photoroom Max 7 Ngày Bảo hành Full",
+        "description": "Photoroom 7 ngày gói Max\nĐịnh dạng: Email|Web mail",
         "category": "ai_video_image",
-        "category_name": "🖼 AI Ảnh / Video",
-        "price_vnd": 16.384615,
-        "price_credit": 16.384615,
+        "category_name": "",
+        "price_vnd": 0.923077,
+        "price_credit": 0.923077,
         "in_stock": true
       },
       {
-        "id": "1f025bfdce0e4ae7",
-        "name": "AUTODESK APP ALL :AUTOCAD, 3DS MAX... 3 NĂM Bảo hành 1 NĂM - Mặc định",
-        "description": "",
+        "id": "15cf1e57999f99e9",
+        "name": "🔥Admin Autodesk All Apps 3000 Users 3 Năm - Bảo hành 1 Tháng",
+        "description": "- Admin Autodesk Panel\n- 3000 Users\n- All apps\n- Định dạng: mail|password|mail reader",
         "category": "autodesk",
-        "category_name": "📐 Autodesk",
-        "price_vnd": 3.8077,
-        "price_credit": 3.8077,
+        "category_name": "",
+        "price_vnd": 22.115384,
+        "price_credit": 22.115384,
         "in_stock": true
       },
       {
@@ -1222,13 +1224,23 @@
         "in_stock": true
       },
       {
-        "id": "40dd95c84952ef9c",
-        "name": "Duolingo - Fam super 5 slot 12M (FW)",
-        "description": "Duolingo Plus (now called Super Duolingo) is the paid version of the Duolingo language learning app. This package is designed to enhance the learning experience, helping users learn more effectively without interruptions like the free version.\n\nWith Duolingo Plus, you'll learn without ads, helping you maintain focus throughout your studies. Furthermore, one of the biggest benefits is unlimited hearts (hearts), meaning you can make as many mistakes as you want without the lesson stopping like in the free version.\n\nUsers can also learn offline by downloading lessons, which is very convenient when there's no internet connection. In addition, the intelligent practice system (Practice Hub) helps you review areas where you're weak, thus improving faster. You can also take unlimited quizzes to quickly upgrade your level.\n\nRegarding pricing, Duolingo Plus has different packages depending on the region. Typically, prices range from tens of thousands to over one hundred thousand Vietnamese dong per month if you subscribe annually. There's also a Family package that allows you to share your account with multiple people to save costs. New users usually get a free 14-day [paid-offer] before deciding to subscribe.",
+        "id": "1206a5a5be9eb0d5",
+        "name": "Clone Discord Ngẫu nhiên IP Ngâm 1~6 Tháng Không bảo hành",
+        "description": "✅ Lấy Code Rambler.ru\n✅ User | Pass | Mail | Pass Mail\n⚠ Lưu ý khi mua clone\n• Clone bán ra được hệ thống tự động kiểm tra live 100%.\n• Shop không hỗ trợ bảo hành nếu khách ngâm hoặc sử dụng làm nick bị die.\n• Vui lòng mua thử 1–2 nick trước; dùng ổn rồi hãy mua số lượng lớn.\n• Sau khi mua, khách chủ động đổi mật khẩu. Shop không chịu trách nhiệm về mất mát phát sinh về sau.",
+        "category": "discord",
+        "category_name": "",
+        "price_vnd": 2.538462,
+        "price_credit": 2.538462,
+        "in_stock": true
+      },
+      {
+        "id": "1f2ad8743d40e25e",
+        "name": "Duolingo Max 12 Tháng Bảo hành Full",
+        "description": "🦉 MAX Duolingo 12 Tháng (Nâng Cấp Chính Chủ ) Trải nghiệm học ngoại ngữ mượt mà, hiệu quả và không giới hạn\n\n📌 Tài khoản nâng chính chủ\n- Bảo hành full\n- Sử dụng Duolingo MAX với đầy đủ tính năng nâng cao\n- Học ngoại ngữ không quảng cáo, thoải mái luyện tập mỗi ngày\n- Có thêm nhiều tính năng hỗ trợ học tập, giúp việc học dễ dàng và hiệu quả hơn.\nTẠO TÀI KHOẢN DUOLINGO\n1. Truy cập: https://vi.duolingo.com/log-in?isLoggingIn=true ➔ Chọn \"Chưa có tài khoản? Đăng ký\".\n2. Nhập tuổi ➔ Nhấn \"TIẾP THEO\".\n3. Chọn: \"Đăng ký qua email\".\n4. Điền thông tin: Tên - Email - Mật khẩu.\n5. Hoàn tất: Nhấn \"TẠO TÀI KHOẢN\".\n\n❗Lưu ý:\nPhải tắt liên kết mạng xã hội: Facebook+ Google trong app Duolingo\n\n📥 Gửi lại thông tin bên dưới để shop nâng cấp:\nEmail + Mật khẩu\n\nẢnh HDSD: bit.ly/4dW3XSh",
         "category": "duolingo",
         "category_name": "",
-        "price_vnd": 39.813,
-        "price_credit": 39.813,
+        "price_vnd": 33.173077,
+        "price_credit": 33.173077,
         "in_stock": true
       },
       {
@@ -1242,13 +1254,13 @@
         "in_stock": true
       },
       {
-        "id": "da7c3727c5345f8b",
-        "name": "Figma",
-        "description": "",
+        "id": "5bf547b5e7953422",
+        "name": "Figma Pro Edu 1 Năm - Bảo hành 1 Tháng",
+        "description": "🎨 FIGMA PRO EDUCATOR – 1 NĂM | BH 1 THÁNG\n━━━━━━━━━━━━━━━━━━\n\n✨ Gói Figma dành cho học tập, thiết kế UI/UX và làm việc nhóm.\n🛡 Bảo hành 1 tháng kể từ khi nhận hàng theo đúng chính sách của Shop.\n💎 Xác minh Edu thật, thời hạn 1 năm – hàng tốt, sử dụng ổn định.\n\n✨ QUYỀN LỢI NỔI BẬT\n• Không giới hạn file và dự án thiết kế.\n• Prototype nâng cao, tương tác mượt mà.\n• Team Library & Design System đồng bộ cho nhóm.\n• Dev Mode / Handoff hỗ trợ bàn giao code nhanh chóng.\n• Phù hợp làm bài tập, đồ án và thiết kế UI/UX chuyên nghiệp.\n\n📦 ĐỊNH DẠNG BÀN GIAO & LƯU Ý\n• Định dạng: MAIL | PASS | 2FA.\n• Không được thay đổi email sau khi đã nâng cấp.\n• Mua số lượng nhiều inbox Admin để có giá tốt hơn.\n• Vui lòng kiểm tra thông tin và quyền lợi ngay sau khi nhận tài khoản.",
         "category": "figma",
-        "category_name": "",
-        "price_vnd": 13.86,
-        "price_credit": 13.86,
+        "category_name": "🎨 Figma",
+        "price_vnd": 8.307692,
+        "price_credit": 8.307692,
         "in_stock": true
       },
       {
@@ -1272,33 +1284,23 @@
         "in_stock": true
       },
       {
-        "id": "4517cc2273bcbc6e",
-        "name": "🔥 Grok - Grok super 1M (W2D)",
-        "description": "Pre-provided account\nPackage warranty only, no warranty for other issues\nIn-app iOS instructions, orders need to be placed in advance (within 1 hour - 24 hours, cannot be canceled during the process)",
+        "id": "332ce7958b800472",
+        "name": "Grok Premium 14 Ngày - 24 Ngày Bảo hành 3 Ngày",
+        "description": "Grok Premium\nLưu Ý :\nMua về vui lòng đổi pass\nChỉ Bảo hành gói 3 ngày sử dụng\nSử dụng Cusor trên Grok",
         "category": "grok",
-        "category_name": "😐 Grok",
-        "price_vnd": 46.536,
-        "price_credit": 46.536,
+        "category_name": "",
+        "price_vnd": 8.76923,
+        "price_credit": 8.76923,
         "in_stock": true
       },
       {
-        "id": "842aadd882b67d49",
-        "name": "HIGGSFIELD MAX 3K CREDITS 1 THÁNG BẢO HÀNH 5 NGÀY - Mặc định",
-        "description": "",
+        "id": "2a9888375de954ae",
+        "name": "Higgsfield Genjutsu hạn 1 tháng - Bảo hành 24h",
+        "description": "💎 Mô tả:\n🎬 HIGGSFIELD – GENJUTSU\n\n✅ Gói Free Tạo 1 video bằng Motion,Swap Genjutsu\n🎥 Chất lượng:  480p or 720p| 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Higgsfield | MK Higgsfield | Liên kết OTP\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
         "category": "higgsfield",
-        "category_name": "🚀 Higgsfield",
-        "price_vnd": 153.7692,
-        "price_credit": 153.7692,
-        "in_stock": true
-      },
-      {
-        "id": "4d94a9b42623d11a",
-        "name": "KLING 792-992 CREDITS 1 THÁNG BẢO HÀNH 24H - Mặc định",
-        "description": "",
-        "category": "kling",
-        "category_name": "🎥 Kling",
-        "price_vnd": 9.6923,
-        "price_credit": 9.6923,
+        "category_name": "",
+        "price_vnd": 1.153846,
+        "price_credit": 1.153846,
         "in_stock": true
       }
     ]
@@ -1308,56 +1310,56 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5393,
-      "total_tokens": 2788373717
+      "share": 0.5433,
+      "total_tokens": 2790499903
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.144,
+      "share": 0.145,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1394,
-      "total_tokens": 720929993
+      "share": 0.1329,
+      "total_tokens": 682397068
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0779,
-      "total_tokens": 402887585
+      "share": 0.0794,
+      "total_tokens": 407826199
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.043,
+      "share": 0.0433,
       "total_tokens": 222153568
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0294,
-      "total_tokens": 152166888
+      "share": 0.0295,
+      "total_tokens": 151345192
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0126,
-      "total_tokens": 65044952
+      "share": 0.0127,
+      "total_tokens": 65045120
     },
     {
       "rank": 8,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0083,
+      "share": 0.0084,
       "total_tokens": 43008258
     },
     {
@@ -1372,7 +1374,7 @@
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0017,
-      "total_tokens": 9006895
+      "total_tokens": 8877494
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
