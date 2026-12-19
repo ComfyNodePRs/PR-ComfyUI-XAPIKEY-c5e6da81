@@ -648,7 +648,8 @@ def render_catalog_block_inner(snapshot: dict[str, Any]) -> str:
     lines: list[str] = [
         f"**Live Sync (UTC):** `{snapshot['synced_at']}` · **Gateway Base URL:** `{snapshot['api_base']}`  ",
         f"**Billing Policy:** {policy['summary']}  ",
-        f"**Exchange Reference:** `1 credit = {rates['credit_vnd']:,} VND` · `1 USD ≈ {rates['usd_exchange_rate']:,} VND`",
+        f"**Exchange Reference:** `1 credit = {rates['credit_vnd']:,} VND` · `1 USD ≈ {rates['usd_exchange_rate']:,} VND`  ",
+        "**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).",
         "",
         "### Active Token-Metered Models (Chat / Embedding / Decision)",
         "",
