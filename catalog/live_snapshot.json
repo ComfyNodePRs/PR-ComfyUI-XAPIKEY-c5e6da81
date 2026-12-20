@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-20T03:25:21Z",
+  "synced_at": "2026-12-20T09:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,9 +1111,9 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 962,
+    "total_skus": 959,
     "categories": {
-      "other": 361,
+      "other": 363,
       "gmail_hotmail": 119,
       "tiktok": 73,
       "vpn": 47,
@@ -1124,28 +1124,28 @@
       "ai_video_image": 20,
       "minimax": 15,
       "streaming": 15,
-      "capcut": 14,
       "telegram": 14,
       "adobe": 13,
+      "capcut": 13,
       "zoom": 13,
+      "veo_gemini": 12,
       "discord": 11,
-      "learning": 11,
       "meitu": 11,
-      "veo_gemini": 11,
       "ai_chat": 10,
-      "design_tools": 9,
+      "learning": 10,
       "grok": 9,
       "kling": 9,
+      "design_tools": 8,
       "duolingo": 7,
       "autodesk": 6,
-      "netflix": 6,
       "notion": 6,
       "workflow_comfyui": 6,
       "figma": 5,
       "gpm": 5,
       "higgsfield": 5,
-      "openart_dreamina": 5,
       "kahoot": 4,
+      "netflix": 4,
+      "openart_dreamina": 4,
       "vieon": 4,
       "picsart": 3,
       "wink": 3,
@@ -1204,13 +1204,13 @@
         "in_stock": true
       },
       {
-        "id": "0859ff50cb8f8690",
-        "name": "ChatGPT Plus STUDENT 4 tháng Bảo hành 1 Tháng",
-        "description": "🎓 CHATGPT STUDENT 4 THÁNG – ĐÃ PAY\n\n✅ Đã thanh toán, mua về chỉ việc dùng.\n📦 Không sẵn hàng, mua xong gửi mã đơn để Shop giao tài khoản. trả đơn trong 24h\n🛡 Chỉ bảo hành khi tài khoản die hoặc tụt gói.\n🔐 Check tài khoản OK → Khách tự Change All.",
+        "id": "03b7c438ee762c3f",
+        "name": "CHATGPT PLUS 1 THÁNG BẢO HÀNH 24H",
+        "description": "- Định dạng: Email| Pass | 2fa\n- Lấy OTP tại 2fa.live\n- Tài khoản đã được đổi 2fa và bảo quản đầy đủ trước khi gửi\n- Không bảo hành với trường hợp đã đổi 2fa hay đnhap cần mã OTP gửi về Email\n- VUI LÒNG ĐỌC KĨ MÔ TẢ",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 35.384616,
-        "price_credit": 35.384616,
+        "price_vnd": 6,
+        "price_credit": 6,
         "in_stock": true
       },
       {
@@ -1310,71 +1310,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5435,
-      "total_tokens": 2797222587
+      "share": 0.5431,
+      "total_tokens": 2724205052
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1447,
+      "share": 0.1484,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1323,
-      "total_tokens": 681056981
+      "share": 0.1389,
+      "total_tokens": 696799967
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0793,
+      "share": 0.0814,
       "total_tokens": 408287915
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0432,
+      "share": 0.0443,
       "total_tokens": 222153568
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0291,
-      "total_tokens": 149879934
+      "share": 0.0151,
+      "total_tokens": 75801828
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0139,
+      "share": 0.0143,
       "total_tokens": 71522491
     },
     {
       "rank": 8,
       "model_name": "glm-5.3-flash",
       "vendor": "Zhipu",
-      "share": 0.0084,
+      "share": 0.0086,
       "total_tokens": 43008258
     },
     {
       "rank": 9,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0033,
+      "share": 0.0034,
       "total_tokens": 16922114
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0017,
-      "total_tokens": 8828287
+      "share": 0.0018,
+      "total_tokens": 8993704
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
